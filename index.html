@@ -13,8 +13,9 @@
   شخصی‌سازی:
   - ثابت‌های EMAIL و WEBSITE در پایین همین فایل.
   - عکس پروفایل: فایل خود را با نام profile.jpg داخل پوشه images
-    کنار index.html قرار بده (images/profile.jpg). تا وقتی فایل
-    نباشد، قاب placeholder نشان می‌دهد و صفحه خراب نمی‌شود.
+    کنار index.html قرار بده (images/profile.jpg). عکس مربعی
+    (مثلاً ۸۰۰×۸۰۰) بهترین نتیجه را می‌دهد. تا وقتی فایل نباشد،
+    placeholder نشان داده می‌شود و صفحه خراب نمی‌شود.
   ============================================================
 -->
 <html lang="fa" dir="rtl" data-mode="paper">
@@ -114,6 +115,9 @@
     .layer-grain{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.055;
       background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
     [data-mode="ink"] .layer-grain{opacity:.09}
+
+    /* ===== placeholder عکس پروفایل: راه‌راه مورب نئوبروتال ===== */
+    .photo-ph{background:repeating-linear-gradient(45deg,#FFC93C 0 16px,#FFD84D 16px 32px)}
 
     /* ===== اجزای نئوبروتال ===== */
     .btn-brutal{display:inline-flex;align-items:center;gap:.5rem;border:3px solid var(--ink);
@@ -245,7 +249,7 @@
 
   <main class="relative z-10">
 
-    <!-- ===== هیرو: معرفی کوتاه + کارت کاوشگر (با عکس پروفایل) ===== -->
+    <!-- ===== هیرو: معرفی کوتاه + کارت کاوشگر (عکس پروفایل بزرگ) ===== -->
     <section id="home" class="scroll-mt-28">
       <div class="wrap pt-32 pb-16 md:pb-20 grid lg:grid-cols-[1.05fr_.95fr] gap-14 items-center">
         <div>
@@ -275,7 +279,7 @@
           </div>
         </div>
 
-        <!-- کارت کاوشگر + استیکرهای پارالاکس -->
+        <!-- کارت کاوشگر: عکس پروفایل بزرگ به‌عنوان تصویر اصلی کارت -->
         <div class="relative max-w-md w-full mx-auto" data-reveal style="--d:200ms">
           <div class="card-brutal rotate-2 hover:rotate-0 transition-transform duration-300 overflow-hidden">
             <div class="bg-accent text-accent-ink border-b-3 border-ink px-4 py-2.5 flex items-center justify-between">
@@ -283,37 +287,33 @@
               <span class="font-mono text-xs font-bold" dir="ltr">EXPLORER PASS</span>
             </div>
 
-            <!-- بنر منظره + قاب عکس پروفایل -->
-            <div class="relative">
-              <svg viewBox="0 0 400 240" class="block w-full h-auto border-b-3 border-ink" role="img" aria-label="تصویرسازی کوهستان و کد">
-                <rect width="400" height="240" fill="#7CC7FF"/>
-                <circle cx="330" cy="58" r="30" fill="#FFC93C" stroke="#141414" stroke-width="4"/>
-                <rect x="36" y="38" width="86" height="22" rx="11" fill="#FFF6E5" stroke="#141414" stroke-width="3"/>
-                <rect x="150" y="66" width="66" height="18" rx="9" fill="#FFF6E5" stroke="#141414" stroke-width="3"/>
-                <path d="M60 62 q8 -9 16 0 M86 54 q8 -9 16 0" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
-                <polygon points="0,200 110,80 220,200" fill="#2F9E44" stroke="#141414" stroke-width="4" stroke-linejoin="round"/>
-                <polygon points="120,200 250,60 380,200" fill="#1B6B3A" stroke="#141414" stroke-width="4" stroke-linejoin="round"/>
-                <polygon points="226,94 250,60 274,94 262,104 250,92 238,104" fill="#FFF6E5" stroke="#141414" stroke-width="3" stroke-linejoin="round"/>
-                <rect x="0" y="196" width="400" height="44" fill="#A3E635" stroke="#141414" stroke-width="4"/>
-                <path d="M210 240 C 200 224 232 216 224 200" fill="none" stroke="#FFF6E5" stroke-width="9" stroke-linecap="round" stroke-dasharray="14 10"/>
-                <rect x="20" y="140" width="80" height="38" fill="#FFD400" stroke="#141414" stroke-width="4"/>
-                <text x="60" y="166" text-anchor="middle" font-family="'Space Mono',monospace" font-size="19" font-weight="700" fill="#141414">&lt;/&gt;</text>
-              </svg>
-
-              <!-- 📷 قاب عکس پروفایل:
-                   فایل عکس را با نام profile.jpg در پوشه images کنار index.html بگذار.
-                   اگر فایل موجود نباشد، img حذف می‌شود و placeholder زیر دیده می‌شود. -->
-              <div class="absolute -bottom-12 left-4 w-28 h-28 border-3 border-ink bg-sun shadow-brutal-sm -rotate-3 overflow-hidden">
-                <span class="absolute inset-0 grid place-items-center text-5xl" aria-hidden="true">👨‍💻</span>
-                <img src="assets/profile.jpg" alt="عکس پروفایل رضا بیات"
-                     class="absolute inset-0 w-full h-full object-cover"
-                     onerror="this.remove()">
+            <!-- 📷 عکس پروفایل بزرگ:
+                 فایل عکس را با نام profile.jpg در پوشه images کنار index.html بگذار.
+                 عکس مربعی (مثلاً ۸۰۰×۸۰۰) بهترین نتیجه را می‌دهد؛ عکس‌های غیرمربع
+                 هم به‌صورت خودکار وسط‌چین و پُر (object-cover) نمایش داده می‌شوند.
+                 اگر فایل موجود نباشد، img حذف می‌شود و placeholder زیر دیده می‌شود. -->
+            <div class="relative aspect-square border-b-3 border-ink overflow-hidden bg-sun">
+              <!-- placeholder تا زمان آپلود عکس -->
+              <div class="absolute inset-0 photo-ph grid place-items-center">
+                <div class="text-center text-ink-fixed">
+                  <span class="block text-7xl" aria-hidden="true">👨‍💻</span>
+                  <p class="font-black mt-3">جای عکس من!</p>
+                  <p class="font-mono text-xs font-bold mt-1 opacity-70" dir="ltr">images/profile.jpg</p>
+                </div>
               </div>
+              <!-- عکس واقعی (وقتی فایل موجود باشد روی placeholder را می‌پوشاند) -->
+              <img src="assets/profile.jpg" alt="عکس پروفایل رضا بیات"
+                   class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                   onerror="this.remove()">
+              <!-- مهر گوشه عکس -->
+              <span class="absolute top-3 left-3 stamp !text-xs bg-surface text-ink -rotate-3">📷 PHOTO ✓</span>
             </div>
 
-            <div class="p-4 pt-16">
-              <p class="font-black text-xl">رضا بیات</p>
-              <p class="font-mono text-xs font-bold opacity-60 mt-0.5" dir="ltr">FULL-STACK DEVELOPER</p>
+            <div class="p-4">
+              <div class="flex items-center justify-between">
+                <p class="font-black text-xl">رضا بیات</p>
+                <p class="font-mono text-xs font-bold opacity-60" dir="ltr">FULL-STACK</p>
+              </div>
               <div class="flex flex-wrap gap-2 mt-3">
                 <span class="stamp !text-xs bg-py text-white">PYTHON ✓</span>
                 <span class="stamp !text-xs bg-dj text-ink-fixed">DJANGO ✓</span>
