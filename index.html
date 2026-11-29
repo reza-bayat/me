@@ -1,177 +1,194 @@
 <!DOCTYPE html>
-<!--
-  ============================================================
-  رضا بیات — صفحه شخصی (سبک نئوبروتالیسم)
-  HTML5 + TailwindCSS (CDN) + Alpine.js (CDN)
-  تک‌فایلی: هیچ فایل CSS/JS داخلی لازم نیست؛ همه منابع از CDN هستند.
-
-  انتشار در GitHub Pages:
-  ۱) این فایل را با نام index.html در ریشه مخزن «me» آپلود/جایگزین کن.
-  ۲) Settings → Pages → Deploy from a branch → main / (root) → Save
-  ۳) بعد از ~۱ دقیقه: https://reza-bayat.github.io/me/
-
-  شخصی‌سازی:
-  - ثابت‌های EMAIL و WEBSITE در پایین همین فایل.
-  - عکس پروفایل: فایل خود را با نام profile.jpg داخل پوشه images
-    کنار index.html قرار بده (images/profile.jpg). عکس مربعی
-    (مثلاً ۸۰۰×۸۰۰) بهترین نتیجه را می‌دهد. تا وقتی فایل نباشد،
-    placeholder نشان داده می‌شود و صفحه خراب نمی‌شود.
-  ============================================================
--->
 <html lang="fa" dir="rtl" data-mode="paper">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>رضا بیات — برنامه‌نویس Full-Stack</title>
-  <meta name="description" content="رضا بیات؛ برنامه‌نویس Full-Stack، مدرس برنامه‌نویسی و طراح سیستم‌های سازمانی. Python، Django، طراحی وب و WordPress. علاقه‌مند به برنامه‌نویسی، هوش مصنوعی، تکنولوژی، عکاسی، نقاشی، طبیعت‌گردی و سفر.">
-  <link rel="canonical" href="https://reza-bayat.github.io/me/">
-  <meta property="og:title" content="رضا بیات — برنامه‌نویس Full-Stack">
-  <meta property="og:description" content="Python · Django · Web · WordPress · آموزش برنامه‌نویسی · سیستم‌های سازمانی">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://reza-bayat.github.io/me/">
-  <meta property="og:locale" content="fa_IR">
-  <meta name="theme-color" content="#FFD400">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23FFD400'/%3E%3Ctext x='50' y='74' font-size='62' text-anchor='middle' font-family='Tahoma' fill='%23141414'%3Eر%3C/text%3E%3C/svg%3E">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رضا بیات — برنامه‌نویس Full-Stack</title>
+<meta name="description" content="رضا بیات؛ برنامه‌نویس Full-Stack، مدرس برنامه‌نویسی و طراح سیستم‌های سازمانی. Python، Django، طراحی وب و WordPress. علاقه‌مند به برنامه‌نویسی، هوش مصنوعی، تکنولوژی، عکاسی، نقاشی، طبیعت‌گردی و سفر.">
+<link rel="canonical" href="https://reza-bayat.github.io/me/">
+<meta property="og:title" content="رضا بیات — برنامه‌نویس Full-Stack">
+<meta property="og:description" content="Python · Django · Web · WordPress · آموزش برنامه‌نویسی · سیستم‌های سازمانی">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://reza-bayat.github.io/me/">
+<meta property="og:locale" content="fa_IR">
+<meta name="theme-color" content="#FFD400">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23FFD400'/%3E%3Ctext x='50' y='74' font-size='62' text-anchor='middle' font-family='Tahoma' fill='%23141414'%3Eر%3C/text%3E%3C/svg%3E">
 
-  <!-- فونت‌ها: وزیرمتن (فارسی) + Space Mono (لهجه ماشین‌نویسی) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;800;900&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;800;900&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
 
-  <!-- Tailwind Play CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            ink: 'var(--ink)', paper: 'var(--paper)', surface: 'var(--surface)', tint: 'var(--tint)',
-            accent: 'var(--accent)', 'accent-ink': 'var(--accent-ink)',
-            'ink-fixed': '#141414', cream: '#FFF6E5',
-            py: '#3B82F6', dj: '#10B981', web: '#FF5DA2', wp: '#FF7A1A',
-            sun: '#FFC93C', sky: '#7CC7FF', leaf: '#2F9E44',
-            success: '#22C55E', warning: '#F59E0B', danger: '#EF4444', info: '#2563EB'
-          },
-          fontFamily: {
-            sans: ['Vazirmatn', 'Tahoma', 'sans-serif'],
-            mono: ['"Space Mono"', 'monospace']
-          },
-          borderWidth: { 3: '3px' },
-          boxShadow: {
-            'brutal-sm': '4px 4px 0 var(--ink)',
-            brutal: '7px 7px 0 var(--ink)',
-            'brutal-lg': '12px 12px 0 var(--ink)'
-          }
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: 'var(--ink)', paper: 'var(--paper)', surface: 'var(--surface)', tint: 'var(--tint)',
+          accent: 'var(--accent)', 'accent-ink': 'var(--accent-ink)',
+          'ink-fixed': '#141414', cream: '#FFF6E5',
+          py: '#3B82F6', dj: '#10B981', web: '#FF5DA2', wp: '#FF7A1A',
+          sun: '#FFC93C', sky: '#7CC7FF', leaf: '#2F9E44',
+          success: '#22C55E', warning: '#F59E0B', danger: '#EF4444', info: '#2563EB'
+        },
+        fontFamily: {
+          sans: ['Vazirmatn', 'Tahoma', 'sans-serif'],
+          mono: ['"Space Mono"', 'monospace']
+        },
+        borderWidth: { 3: '3px', 4: '4px' },
+        boxShadow: {
+          'brutal-sm': '4px 4px 0 var(--ink)',
+          brutal: '7px 7px 0 var(--ink)',
+          'brutal-lg': '12px 12px 0 var(--ink)'
         }
       }
     }
-  </script>
+  }
+</script>
 
-  <!-- Alpine.js CDN -->
-  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
 
-  <!-- اعمال تم ذخیره‌شده پیش از اولین رندر (بدون پرش رنگ) -->
-  <script>
-    (function () {
-      try {
-        var A = [['#FFD400','#141414'],['#FF5DA2','#141414'],['#2563EB','#FFFFFF'],['#A3E635','#141414'],['#FF7A1A','#141414']];
-        var a = parseInt(localStorage.getItem('rb-accent') || '0', 10);
-        if (!(a >= 0 && a < A.length)) a = 0;
-        var r = document.documentElement;
-        r.dataset.mode = localStorage.getItem('rb-ink') === '1' ? 'ink' : 'paper';
-        r.style.setProperty('--accent', A[a][0]);
-        r.style.setProperty('--accent-ink', A[a][1]);
-      } catch (e) {}
-    })();
-  </script>
+<script>
+  (function () {
+    try {
+      var A = [['#FFD400','#141414'],['#FF5DA2','#141414'],['#2563EB','#FFFFFF'],['#A3E635','#141414'],['#FF7A1A','#141414']];
+      var a = parseInt(localStorage.getItem('rb-accent') || '0', 10);
+      if (!(a >= 0 && a < A.length)) a = 0;
+      var r = document.documentElement;
+      r.dataset.mode = localStorage.getItem('rb-ink') === '1' ? 'ink' : 'paper';
+      r.style.setProperty('--accent', A[a][0]);
+      r.style.setProperty('--accent-ink', A[a][1]);
+    } catch (e) {}
+  })();
+</script>
 
-  <style>
-    /* ===== سیستم رنگ نئوبروتال: کاغذ گرم + جوهر + لهجه‌های اشباع ===== */
-    :root{
-      --paper:#FFF8E7; --surface:#FFFFFF; --tint:#EDF5DC;
-      --ink:#141414; --dot:rgba(20,20,20,.16);
-      --accent:#FFD400; --accent-ink:#141414;
-    }
-    [data-mode="ink"]{
-      --paper:#161616; --surface:#202020; --tint:#1D2416;
-      --ink:#FFF6E5; --dot:rgba(255,246,229,.14);
-    }
-    [x-cloak]{display:none!important}
-    html{scroll-behavior:smooth;scrollbar-color:var(--accent) var(--paper)}
-    body{background:var(--paper);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif}
-    ::selection{background:var(--accent);color:var(--accent-ink)}
-    :focus-visible{outline:3px solid #2563EB;outline-offset:2px}
-    .wrap{width:min(1150px,94%);margin-inline:auto}
+<style>
+  :root{
+    --paper:#FFF8E7; --surface:#FFFFFF; --tint:#EDF5DC;
+    --ink:#141414; --dot:rgba(20,20,20,.16);
+    --accent:#FFD400; --accent-ink:#141414;
+  }
+  [data-mode="ink"]{
+    --paper:#161616; --surface:#202020; --tint:#1D2416;
+    --ink:#FFF6E5; --dot:rgba(255,246,229,.14);
+  }
+  [x-cloak]{display:none!important}
+  html{scroll-behavior:smooth;scrollbar-color:var(--accent) var(--paper)}
+  body{background:var(--paper);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif}
+  ::selection{background:var(--accent);color:var(--accent-ink)}
+  :focus-visible{outline:3px solid #2563EB;outline-offset:2px}
+  .wrap{width:min(1150px,94%);margin-inline:auto}
 
-    /* ===== اسکرول‌بار با زبان بصری خود صفحه ===== */
-    ::-webkit-scrollbar{width:14px;height:14px}
-    ::-webkit-scrollbar-track{background:var(--paper);border-inline-start:3px solid var(--ink)}
-    ::-webkit-scrollbar-thumb{background:var(--accent);border:3px solid var(--ink)}
-    ::-webkit-scrollbar-thumb:hover{background:var(--ink)}
+  /* ===== سیستم آیکون: اسپرایت SVG درون‌خطی ===== */
+  .sprite{position:absolute;width:0;height:0;overflow:hidden}
+  .ico{width:20px;height:20px;flex:none;display:inline-block;vertical-align:middle}
+  .ico-xs{width:13px;height:13px}
+  .ico-sm{width:16px;height:16px}
+  .ico-md{width:22px;height:22px}
+  .ico-lg{width:26px;height:26px}
+  .ico-hero{width:96px;height:96px;stroke-width:1.25}
 
-    /* ===== لایه‌های پس‌زمینه: نقطه‌های چاپی + گرین ===== */
-    .layer-dots{position:fixed;inset:0;z-index:0;pointer-events:none;
-      background-image:radial-gradient(var(--dot) 1.3px,transparent 1.3px);background-size:22px 22px}
-    .layer-grain{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.055;
-      background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
-    [data-mode="ink"] .layer-grain{opacity:.09}
+  ::-webkit-scrollbar{width:14px;height:14px}
+  ::-webkit-scrollbar-track{background:var(--paper);border-inline-start:3px solid var(--ink)}
+  ::-webkit-scrollbar-thumb{background:var(--accent);border:3px solid var(--ink)}
+  ::-webkit-scrollbar-thumb:hover{background:var(--ink)}
 
-    /* ===== placeholder عکس پروفایل: راه‌راه مورب نئوبروتال ===== */
-    .photo-ph{background:repeating-linear-gradient(45deg,#FFC93C 0 16px,#FFD84D 16px 32px)}
+  .layer-dots{position:fixed;inset:0;z-index:0;pointer-events:none;
+    background-image:radial-gradient(var(--dot) 1.3px,transparent 1.3px);background-size:22px 22px}
+  .layer-grain{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.055;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+  [data-mode="ink"] .layer-grain{opacity:.09}
 
-    /* ===== اجزای نئوبروتال ===== */
-    .btn-brutal{display:inline-flex;align-items:center;gap:.5rem;border:3px solid var(--ink);
-      padding:.65rem 1.4rem;font-weight:800;background:var(--surface);color:var(--ink);
-      box-shadow:7px 7px 0 var(--ink);transition:transform .15s,box-shadow .15s;cursor:pointer;text-decoration:none}
-    .btn-brutal:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--ink)}
-    .btn-brutal:active{transform:translate(7px,7px);box-shadow:0 0 0 var(--ink)}
-    .btn-accent{background:var(--accent);color:var(--accent-ink)}
-    .btn-dark{background:#141414;color:#FFF6E5}
-    .btn-sm{padding:.4rem 1rem;font-size:.85rem;box-shadow:4px 4px 0 var(--ink)}
-    .card-brutal{background:var(--surface);border:3px solid var(--ink);box-shadow:7px 7px 0 var(--ink)}
-    .card-hover{transition:transform .18s,box-shadow .18s}
-    .card-hover:hover{transform:translate(-3px,-3px);box-shadow:11px 11px 0 var(--ink)}
-    .stamp{display:inline-flex;align-items:center;gap:.45rem;border:2px solid var(--ink);
-      padding:.2rem .75rem;font-weight:800;font-size:.8rem;background:var(--surface);box-shadow:3px 3px 0 var(--ink)}
-    .tag{border:2px solid var(--ink);background:var(--paper);padding:.05rem .55rem;font-size:.72rem;font-weight:700}
-    .chip-btn{border:2px solid var(--ink);padding:.3rem .9rem;font-weight:800;font-size:.85rem;
-      background:var(--surface);color:var(--ink);box-shadow:3px 3px 0 var(--ink);transition:.15s;cursor:pointer}
-    .chip-btn:hover{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
-    .chip-active{background:var(--ink);color:var(--paper)}
-    .nav-link{border:2px solid transparent;padding:.25rem .6rem;font-weight:800;color:var(--ink);text-decoration:none;transition:.15s}
-    .nav-link:hover{border-color:var(--ink)}
-    .nav-active{background:var(--accent);color:var(--accent-ink);border-color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
-    .icon-btn{width:42px;height:42px;display:grid;place-items:center;border:3px solid var(--ink);
-      background:var(--surface);color:var(--ink);box-shadow:4px 4px 0 var(--ink);cursor:pointer;transition:.15s;font-weight:900;font-size:1.05rem}
-    .icon-btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
-    .accent-dot{width:26px;height:26px;border:2px solid var(--ink);cursor:pointer;box-shadow:2px 2px 0 var(--ink);transition:.15s}
-    .accent-dot[aria-pressed="true"]{transform:translate(2px,2px);box-shadow:0 0 0 var(--ink);outline:3px solid var(--ink);outline-offset:2px}
-    .skip-link{position:fixed;top:.6rem;inset-inline-start:.6rem;z-index:70;transform:translateY(-300%);
-      background:var(--accent);color:var(--accent-ink);border:3px solid var(--ink);padding:.5rem 1rem;font-weight:800;box-shadow:4px 4px 0 var(--ink);transition:transform .2s}
-    .skip-link:focus{transform:translateY(0)}
-    .barcode{height:2rem;background:repeating-linear-gradient(90deg,var(--ink) 0 3px,transparent 3px 6px,var(--ink) 6px 9px,transparent 9px 14px)}
+  .btn-brutal{display:inline-flex;align-items:center;gap:.5rem;border:3px solid var(--ink);
+    padding:.65rem 1.4rem;font-weight:800;background:var(--surface);color:var(--ink);
+    box-shadow:7px 7px 0 var(--ink);transition:transform .15s,box-shadow .15s;cursor:pointer;text-decoration:none}
+  .btn-brutal:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--ink)}
+  .btn-brutal:active{transform:translate(7px,7px);box-shadow:0 0 0 var(--ink)}
+  .btn-accent{background:var(--accent);color:var(--accent-ink)}
+  .btn-dark{background:#141414;color:#FFF6E5}
+  .btn-sm{padding:.4rem 1rem;font-size:.85rem;box-shadow:4px 4px 0 var(--ink)}
+  .card-brutal{background:var(--surface);border:3px solid var(--ink);box-shadow:7px 7px 0 var(--ink)}
+  .card-hover{transition:transform .18s,box-shadow .18s}
+  .card-hover:hover{transform:translate(-3px,-3px);box-shadow:11px 11px 0 var(--ink)}
+  .stamp{display:inline-flex;align-items:center;gap:.45rem;border:2px solid var(--ink);
+    padding:.2rem .75rem;font-weight:800;font-size:.8rem;background:var(--surface);box-shadow:3px 3px 0 var(--ink)}
+  .tag{border:2px solid var(--ink);background:var(--paper);padding:.05rem .55rem;font-size:.72rem;font-weight:700}
+  .chip-btn{display:inline-flex;align-items:center;gap:.4rem;border:2px solid var(--ink);padding:.3rem .9rem;font-weight:800;font-size:.85rem;
+    background:var(--surface);color:var(--ink);box-shadow:3px 3px 0 var(--ink);transition:.15s;cursor:pointer}
+  .chip-btn:hover{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+  .chip-active{background:var(--ink);color:var(--paper)}
+  .nav-link{border:2px solid transparent;padding:.25rem .6rem;font-weight:800;color:var(--ink);text-decoration:none;transition:.15s}
+  .nav-link:hover{border-color:var(--ink)}
+  .nav-active{background:var(--accent);color:var(--accent-ink);border-color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
+  .icon-btn{width:42px;height:42px;display:grid;place-items:center;border:3px solid var(--ink);
+    background:var(--surface);color:var(--ink);box-shadow:4px 4px 0 var(--ink);cursor:pointer;transition:.15s;font-weight:900}
+  .icon-btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+  .accent-dot{width:26px;height:26px;border:2px solid var(--ink);cursor:pointer;box-shadow:2px 2px 0 var(--ink);transition:.15s}
+  .accent-dot[aria-pressed="true"]{transform:translate(2px,2px);box-shadow:0 0 0 var(--ink);outline:3px solid var(--ink);outline-offset:2px}
+  .skip-link{position:fixed;top:.6rem;inset-inline-start:.6rem;z-index:70;transform:translateY(-300%);
+    background:var(--accent);color:var(--accent-ink);border:3px solid var(--ink);padding:.5rem 1rem;font-weight:800;box-shadow:4px 4px 0 var(--ink);transition:transform .2s}
+  .skip-link:focus{transform:translateY(0)}
+  .tile{display:grid;place-items:center;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);flex:none}
+  .barcode{height:2rem;background:repeating-linear-gradient(90deg,var(--ink) 0 3px,transparent 3px 6px,var(--ink) 6px 9px,transparent 9px 14px)}
 
-    /* ===== تیکر (Marquee) ===== */
-    .marquee{overflow:hidden}
-    .marquee-track{display:flex;width:max-content;animation:marquee 36s linear infinite}
-    .marquee:hover .marquee-track{animation-play-state:paused}
-    @keyframes marquee{to{transform:translateX(-50%)}}
+  /* ===== کارت کاوشگر یکپارچه: عکس پروفایل + شناسنامه کاوش ===== */
+  .pass{max-width:400px;margin-inline:auto;position:relative}
+  .pass-photo-wrap{margin-top:-58px;padding-inline:18px;position:relative;z-index:2}
+  .pass-photo{position:relative;aspect-ratio:1/1;transform:rotate(-1.5deg);transition:transform .35s ease}
+  .pass:hover .pass-photo{transform:rotate(0deg)}
+  .pass-photo-inner{position:absolute;inset:0;overflow:hidden;background:var(--tint);
+    border:4px solid var(--ink);box-shadow:8px 8px 0 var(--ink)}
+  .pass-tape{position:absolute;top:-13px;left:50%;transform:translateX(-50%) rotate(-2deg);
+    width:104px;height:28px;background:var(--accent);border:2px solid var(--ink);
+    box-shadow:3px 3px 0 var(--ink);z-index:3}
+  .pass-tape::before,.pass-tape::after{content:"";position:absolute;top:50%;width:5px;height:5px;
+    background:var(--ink);border-radius:50%;transform:translateY(-50%)}
+  .pass-tape::before{left:7px}
+  .pass-tape::after{right:7px}
+  .profile-placeholder{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:.5rem;color:var(--ink);
+    background:
+      linear-gradient(135deg, var(--tint) 25%, transparent 25%) 0 0/40px 40px,
+      linear-gradient(225deg, var(--tint) 25%, transparent 25%) 0 0/40px 40px,
+      linear-gradient(45deg, var(--tint) 25%, transparent 25%) 0 0/40px 40px,
+      linear-gradient(315deg, var(--tint) 25%, var(--paper) 25%) 0 0/40px 40px;
+    background-color:var(--paper)}
+  .profile-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;
+    filter:contrast(1.05) saturate(1.05)}
+  .pass-body{background-image:repeating-linear-gradient(45deg,var(--dot) 0 1px,transparent 1px 10px)}
+  .pass-chip{width:38px;height:28px;border:2px solid var(--ink);flex:none;position:relative;
+    background:linear-gradient(135deg,#FFC93C 0%,#FF5DA2 48%,#2563EB 100%)}
+  .pass-chip::after{content:"";position:absolute;inset:4px;
+    background:
+      linear-gradient(var(--ink) 1px,transparent 1px) 0 0/100% 6px,
+      linear-gradient(90deg,var(--ink) 1px,transparent 1px) 0 0/8px 100%;
+    opacity:.55}
+  .pass-cell{padding:.5rem .7rem}
+  .pass-cell + .pass-cell{border-inline-start:2px solid var(--ink)}
 
-    /* ===== ورود پلکانی هنگام اسکرول ===== */
-    .reveal-ready [data-reveal]{opacity:0;transform:translateY(26px);
-      transition:opacity .55s ease,transform .55s cubic-bezier(.22,1.2,.36,1);transition-delay:var(--d,0ms)}
-    .reveal-ready [data-reveal].is-in{opacity:1;transform:translateY(0)}
+  .marquee{overflow:hidden}
+  .marquee-track{display:flex;width:max-content;animation:marquee 36s linear infinite}
+  .marquee:hover .marquee-track{animation-play-state:paused}
+  .mq-dot{width:8px;height:8px;background:var(--accent);transform:rotate(45deg);flex:none;
+    border:1px solid rgba(255,246,229,.3)}
+  @keyframes marquee{to{transform:translateX(-50%)}}
 
-    @media (prefers-reduced-motion: reduce){
-      html{scroll-behavior:auto}
-      .marquee-track{animation:none}
-      .reveal-ready [data-reveal]{opacity:1;transform:none;transition:none}
-      *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
-    }
-  </style>
-  <noscript>
-    <style>.m-nav{display:block!important}#menu-toggle{display:none!important}</style>
-  </noscript>
+  .reveal-ready [data-reveal]{opacity:0;transform:translateY(26px);
+    transition:opacity .55s ease,transform .55s cubic-bezier(.22,1.2,.36,1);transition-delay:var(--d,0ms)}
+  .reveal-ready [data-reveal].is-in{opacity:1;transform:translateY(0)}
+
+  .hero-grid{display:grid;grid-template-columns:1fr;gap:3rem;align-items:center}
+  @media (min-width:1024px){
+    .hero-grid{grid-template-columns:1.05fr minmax(360px,400px);gap:3.5rem}
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .marquee-track{animation:none}
+    .reveal-ready [data-reveal]{opacity:1;transform:none;transition:none}
+    *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+  }
+</style>
+<noscript><style>.m-nav{display:block!important}#menu-toggle{display:none!important}</style></noscript>
 </head>
 
 <body class="font-sans overflow-x-hidden"
@@ -179,82 +196,138 @@
       @scroll.window.passive="onScroll()" @resize.window.passive="onScroll()"
       @keydown.escape.window="menu=false">
 
-  <!-- لایه‌های پس‌زمینه -->
-  <div class="layer-dots" aria-hidden="true"></div>
-  <div class="layer-grain" aria-hidden="true"></div>
+<!-- ================= اسپرایت آیکون‌ها ================= -->
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-4 0"/><path d="M14 10V4a2 2 0 0 0-4 0v2"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+  <symbol id="i-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+  <symbol id="i-arrow-ur" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+  <symbol id="i-rotate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+  <symbol id="i-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.94 15.5A2 2 0 0 0 8.5 14.06l-6.14-1.58a.5.5 0 0 1 0-.96L8.5 9.94A2 2 0 0 0 9.94 8.5l1.58-6.14a.5.5 0 0 1 .96 0L14.06 8.5A2 2 0 0 0 15.5 9.94l6.14 1.58a.5.5 0 0 1 0 .96L15.5 14.06a2 2 0 0 0-1.44 1.44l-1.58 6.14a.5.5 0 0 1-.96 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/></symbol>
+  <symbol id="i-git-commit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><line x1="3" x2="9" y1="12" y2="12"/><line x1="15" x2="21" y1="12" y2="12"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-activity" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+  <symbol id="i-terminal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></symbol>
+  <symbol id="i-server" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2"/><rect width="20" height="8" x="2" y="14" rx="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></symbol>
+  <symbol id="i-monitor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></symbol>
+  <symbol id="i-graduation" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.92a1 1 0 0 0-.02-1.84L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.83l8.57 3.91a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></symbol>
+  <symbol id="i-bot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></symbol>
+  <symbol id="i-rocket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></symbol>
+  <symbol id="i-brush" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9.06 11.9 8.07-8.06a2.85 2.85 0 1 1 4.03 4.03l-8.06 8.08"/><path d="M7.07 14.94c-1.66 0-3 1.35-3 3.02 0 1.33-2.5 1.52-2 2.02 1.08 1.1 2.49 2.02 4 2.02 2.2 0 4-1.8 4-4.04a3.01 3.01 0 0 0-3-3.02z"/></symbol>
+  <symbol id="i-mountain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol>
+  <symbol id="i-backpack" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M9 6V4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M8 21v-5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v5"/><path d="M8 10h8"/><path d="M8 18h8"/></symbol>
+  <symbol id="i-droplet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+  <symbol id="i-apple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.94c1.5 0 2.75 1.06 4 1.06 3 0 6-8 6-12.22A4.91 4.91 0 0 0 17 5c-2.22 0-4 1.44-5 2-1-.56-2.78-2-5-2a4.9 4.9 0 0 0-5 4.78C2 14 5 22 8 22c1.25 0 2.5-1.06 4-1.06Z"/><path d="M10 2c1 .5 2 2 2 5"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.11 5.55a2 2 0 0 0 1.78 0l3.66-1.83A1 1 0 0 1 21 4.62v12.76a1 1 0 0 1-.55.9l-4.56 2.27a2 2 0 0 1-1.78 0l-4.22-2.1a2 2 0 0 0-1.78 0l-3.66 1.83A1 1 0 0 1 3 19.38V6.62a1 1 0 0 1 .55-.9l4.56-2.27a2 2 0 0 1 1.78 0z"/><path d="M15 5.76v15"/><path d="M9 3.24v15"/></symbol>
+  <symbol id="i-flashlight" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6c0 2-2 2-2 4v10a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V10c0-2-2-2-2-4V2h12z"/><line x1="6" x2="18" y1="6" y2="6"/><line x1="12" x2="12" y1="12" y2="12"/></symbol>
+  <symbol id="i-cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 2a2 2 0 0 0-2 2v5H4a2 2 0 0 0-2 2v2c0 1.1.9 2 2 2h5v5c0 1.1.9 2 2 2h2a2 2 0 0 0 2-2v-5h5a2 2 0 0 0 2-2v-2a2 2 0 0 0-2-2h-5V4a2 2 0 0 0-2-2h-2z"/></symbol>
+  <symbol id="i-shirt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></symbol>
+  <symbol id="i-glasses" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="15" r="4"/><circle cx="18" cy="15" r="4"/><path d="M14 15a2 2 0 0 0-2-2 2 2 0 0 0-2 2"/><path d="M2.5 13 5 7c.7-1.3 1.4-2 3-2"/><path d="M21.5 13 19 7c-.7-1.3-1.5-2-3-2"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+  <symbol id="i-knife" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l3-1 12-12a2.83 2.83 0 0 0-4-4L2 16z"/><path d="m6 18-2-2"/></symbol>
+  <symbol id="i-battery" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 7h1a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-1"/><path d="M6 7H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="m11 7-3 5h4l-3 5"/><line x1="22" x2="22" y1="11" y2="13"/></symbol>
+  <symbol id="i-footprints" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z"/><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z"/><path d="M16 17h4"/><path d="M4 13h4"/></symbol>
+  <symbol id="i-megaphone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></symbol>
+  <symbol id="i-github" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></symbol>
+</svg>
 
-  <a class="skip-link" href="#home">پرش به محتوا</a>
+<div class="layer-dots" aria-hidden="true"></div>
+<div class="layer-grain" aria-hidden="true"></div>
 
-  <!-- ===== ناوبری چسبان ===== -->
-  <header class="fixed top-0 inset-x-0 z-50 bg-paper border-b-3 border-ink">
-    <div class="wrap flex items-center justify-between gap-3 h-[72px]">
-      <a href="#home" class="flex items-center gap-2.5 shrink-0">
-        <span class="w-10 h-10 grid place-items-center bg-accent text-accent-ink border-3 border-ink shadow-brutal-sm font-black text-lg">ر</span>
-        <span class="font-black text-lg leading-none">رضا بیات
-          <span class="block font-mono text-[10px] font-normal opacity-60 mt-0.5" dir="ltr">reza-bayat / me</span>
-        </span>
-      </a>
+<a class="skip-link" href="#home">پرش به محتوا</a>
 
-      <nav class="hidden md:flex items-center gap-1" aria-label="منوی اصلی">
-        <a href="#home" class="nav-link" :class="active==='home' && 'nav-active'" :aria-current="active==='home' ? 'page' : null">درباره</a>
-        <a href="#skills" class="nav-link" :class="active==='skills' && 'nav-active'" :aria-current="active==='skills' ? 'page' : null">مهارت‌ها</a>
-        <a href="#projects" class="nav-link" :class="active==='projects' && 'nav-active'" :aria-current="active==='projects' ? 'page' : null">پروژه‌ها</a>
-        <a href="#interests" class="nav-link" :class="active==='interests' && 'nav-active'" :aria-current="active==='interests' ? 'page' : null">علایق</a>
-      </nav>
+<!-- ===== ناوبری چسبان ===== -->
+<header class="fixed top-0 inset-x-0 z-50 bg-paper border-b-3 border-ink">
+  <div class="wrap flex items-center justify-between gap-3 h-[72px]">
+    <a href="#home" class="flex items-center gap-2.5 shrink-0">
+      <span class="w-10 h-10 grid place-items-center bg-accent text-accent-ink border-3 border-ink shadow-brutal-sm font-black text-lg">ر</span>
+      <span class="font-black text-lg leading-none">رضا بیات
+        <span class="block font-mono text-[10px] font-normal opacity-60 mt-0.5" dir="ltr">reza-bayat / me</span>
+      </span>
+    </a>
 
-      <div class="flex items-center gap-2">
-        <!-- انتخاب رنگ لهجه (زنده، بدون فرم) -->
-        <div class="hidden lg:flex items-center gap-1.5 me-1" role="group" aria-label="رنگ لهجه صفحه">
-          <template x-for="(a,i) in accents" :key="a.name">
-            <button type="button" class="accent-dot" :style="'background:'+a.hex"
-                    :aria-pressed="accentIdx===i ? 'true' : 'false'" :aria-label="'رنگ '+a.name" :title="a.name"
-                    @click="setAccent(i)"></button>
-          </template>
-        </div>
-        <button type="button" class="icon-btn" @click="ink=!ink" :aria-pressed="ink ? 'true' : 'false'"
-                :title="ink ? 'حالت کاغذی' : 'حالت جوهری'" :aria-label="ink ? 'حالت کاغذی' : 'حالت جوهری'">
-          <span x-text="ink ? '☀' : '◐'"></span>
-        </button>
-        <a href="#contact" class="btn-brutal btn-accent btn-sm hidden sm:inline-flex">تماس</a>
-        <button type="button" id="menu-toggle" class="icon-btn md:hidden" @click="menu=!menu"
-                :aria-expanded="menu ? 'true' : 'false'" aria-controls="m-nav" aria-label="باز و بسته کردن منو">
-          <span x-text="menu ? '✕' : '☰'"></span>
-        </button>
-      </div>
-    </div>
+    <nav class="hidden md:flex items-center gap-1" aria-label="منوی اصلی">
+      <a href="#home" class="nav-link" :class="active==='home' && 'nav-active'" :aria-current="active==='home' ? 'page' : null">درباره</a>
+      <a href="#skills" class="nav-link" :class="active==='skills' && 'nav-active'" :aria-current="active==='skills' ? 'page' : null">مهارت‌ها</a>
+      <a href="#projects" class="nav-link" :class="active==='projects' && 'nav-active'" :aria-current="active==='projects' ? 'page' : null">پروژه‌ها</a>
+      <a href="#interests" class="nav-link" :class="active==='interests' && 'nav-active'" :aria-current="active==='interests' ? 'page' : null">علایق</a>
+    </nav>
 
-    <!-- نوار پیشرفت اسکرول -->
-    <div class="absolute bottom-0 right-0 h-[5px] w-full bg-accent origin-right" :style="'transform:scaleX('+progress+')'" aria-hidden="true"></div>
-
-    <!-- منوی موبایل -->
-    <div id="m-nav" class="m-nav md:hidden absolute top-full inset-x-0 bg-paper border-b-3 border-ink shadow-brutal"
-         x-show="menu" x-cloak x-transition.opacity.duration.150ms>
-      <nav class="wrap py-4 flex flex-col gap-1" aria-label="منوی موبایل">
-        <a href="#home" class="nav-link text-lg py-2" @click="menu=false" :class="active==='home' && 'nav-active'">درباره</a>
-        <a href="#skills" class="nav-link text-lg py-2" @click="menu=false" :class="active==='skills' && 'nav-active'">مهارت‌ها</a>
-        <a href="#projects" class="nav-link text-lg py-2" @click="menu=false" :class="active==='projects' && 'nav-active'">پروژه‌ها</a>
-        <a href="#interests" class="nav-link text-lg py-2" @click="menu=false" :class="active==='interests' && 'nav-active'">علایق</a>
-        <a href="#contact" class="nav-link text-lg py-2" @click="menu=false" :class="active==='contact' && 'nav-active'">تماس</a>
-      </nav>
-      <div class="wrap pb-4 flex items-center gap-2">
-        <span class="text-xs font-bold">رنگ لهجه:</span>
-        <template x-for="(a,i) in accents" :key="'m-'+a.name">
+    <div class="flex items-center gap-2">
+      <div class="hidden lg:flex items-center gap-1.5 me-1" role="group" aria-label="رنگ لهجه صفحه">
+        <template x-for="(a,i) in accents" :key="a.name">
           <button type="button" class="accent-dot" :style="'background:'+a.hex"
-                  :aria-pressed="accentIdx===i ? 'true' : 'false'" :aria-label="'رنگ '+a.name"
+                  :aria-pressed="accentIdx===i ? 'true' : 'false'" :aria-label="'رنگ '+a.name" :title="a.name"
                   @click="setAccent(i)"></button>
         </template>
       </div>
+      <button type="button" class="icon-btn" @click="ink=!ink" :aria-pressed="ink ? 'true' : 'false'"
+              :title="ink ? 'حالت کاغذی' : 'حالت جوهری'" :aria-label="ink ? 'حالت کاغذی' : 'حالت جوهری'">
+        <svg class="ico" viewBox="0 0 24 24" x-show="!ink" aria-hidden="true"><use href="#i-moon"/></svg>
+        <svg class="ico" viewBox="0 0 24 24" x-show="ink" x-cloak aria-hidden="true"><use href="#i-sun"/></svg>
+      </button>
+      <a href="#contact" class="btn-brutal btn-accent btn-sm hidden sm:inline-flex">
+        <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg>
+        تماس
+      </a>
+      <button type="button" id="menu-toggle" class="icon-btn md:hidden" @click="menu=!menu"
+              :aria-expanded="menu ? 'true' : 'false'" aria-controls="m-nav" aria-label="باز و بسته کردن منو">
+        <svg class="ico" viewBox="0 0 24 24" x-show="!menu" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="ico" viewBox="0 0 24 24" x-show="menu" x-cloak aria-hidden="true"><use href="#i-x"/></svg>
+      </button>
     </div>
-  </header>
+  </div>
 
-  <main class="relative z-10">
+  <div class="absolute bottom-0 right-0 h-[5px] w-full bg-accent origin-right" :style="'transform:scaleX('+progress+')'" aria-hidden="true"></div>
 
-    <!-- ===== هیرو: معرفی کوتاه + کارت کاوشگر (عکس پروفایل بزرگ) ===== -->
-    <section id="home" class="scroll-mt-28">
-      <div class="wrap pt-32 pb-16 md:pb-20 grid lg:grid-cols-[1.05fr_.95fr] gap-14 items-center">
-        <div>
-          <span class="stamp -rotate-1" data-reveal>👋 سلام، من</span>
-          <h1 class="text-5xl md:text-7xl font-black leading-[1.15] mt-5" data-reveal style="--d:80ms">
+  <div id="m-nav" class="m-nav md:hidden absolute top-full inset-x-0 bg-paper border-b-3 border-ink shadow-brutal"
+       x-show="menu" x-cloak x-transition.opacity.duration.150ms>
+    <nav class="wrap py-4 flex flex-col gap-1" aria-label="منوی موبایل">
+      <a href="#home" class="nav-link text-lg py-2" @click="menu=false" :class="active==='home' && 'nav-active'">درباره</a>
+      <a href="#skills" class="nav-link text-lg py-2" @click="menu=false" :class="active==='skills' && 'nav-active'">مهارت‌ها</a>
+      <a href="#projects" class="nav-link text-lg py-2" @click="menu=false" :class="active==='projects' && 'nav-active'">پروژه‌ها</a>
+      <a href="#interests" class="nav-link text-lg py-2" @click="menu=false" :class="active==='interests' && 'nav-active'">علایق</a>
+      <a href="#contact" class="nav-link text-lg py-2" @click="menu=false" :class="active==='contact' && 'nav-active'">تماس</a>
+    </nav>
+    <div class="wrap pb-4 flex items-center gap-2">
+      <span class="text-xs font-bold">رنگ لهجه:</span>
+      <template x-for="(a,i) in accents" :key="'m-'+a.name">
+        <button type="button" class="accent-dot" :style="'background:'+a.hex"
+                :aria-pressed="accentIdx===i ? 'true' : 'false'" :aria-label="'رنگ '+a.name"
+                @click="setAccent(i)"></button>
+      </template>
+    </div>
+  </div>
+</header>
+
+<main class="relative z-10">
+
+  <!-- ===== هیرو: معرفی + کارت کاوشگر یکپارچه (عکس پروفایل داخل کارت) ===== -->
+  <section id="home" class="scroll-mt-28">
+    <div class="wrap pt-28 pb-16 md:pb-20">
+      <div class="hero-grid">
+
+        <div class="hero-text">
+          <span class="stamp -rotate-1" data-reveal>
+            <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-hand"/></svg>
+            سلام، من
+          </span>
+          <h1 class="text-5xl md:text-6xl font-black leading-[1.15] mt-5" data-reveal style="--d:80ms">
             رضا
             <span class="inline-block bg-accent text-accent-ink px-3 border-3 border-ink shadow-brutal -rotate-1">بیات</span>
           </h1>
@@ -262,666 +335,752 @@
             برنامه‌نویس
             <span dir="ltr" class="font-mono font-bold bg-ink-fixed text-cream px-2 py-0.5 text-base md:text-lg">FULL-STACK</span>
           </p>
-          <p class="mt-4 max-w-xl font-bold opacity-80 leading-8" data-reveal style="--d:240ms">
+          <p class="mt-4 font-bold opacity-80 leading-8 max-w-xl" data-reveal style="--d:240ms">
             با کد، ایده‌ها را به محصول تبدیل می‌کنم؛ از بک‌اند قدرتمند با Python و Django
             تا رابط کاربری تمیز و ریسپانسیو. آموزش برنامه‌نویسی و طراحی سیستم‌های سازمانی
             هم بخش مهمی از کار من است؛ برای سایت‌های محتوایی هم از WordPress کمک می‌گیرم.
           </p>
           <div class="flex flex-wrap gap-4 mt-8" data-reveal style="--d:320ms">
-            <a href="#contact" class="btn-brutal btn-accent">تماس با من ✉</a>
-            <a href="#skills" class="btn-brutal">مهارت‌ها ↓</a>
+            <a href="#contact" class="btn-brutal btn-accent">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg>
+              تماس با من
+            </a>
+            <a href="#skills" class="btn-brutal">
+              مهارت‌ها
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-down"/></svg>
+            </a>
           </div>
-          <div class="mt-7" data-reveal style="--d:400ms">
+          <div class="flex flex-wrap gap-3 mt-7" data-reveal style="--d:400ms">
             <span class="stamp rotate-1">
               <span class="w-2.5 h-2.5 bg-success border-2 border-ink inline-block animate-pulse"></span>
               آماده همکاری
             </span>
+            <span class="stamp -rotate-1 bg-sun text-ink-fixed">
+              <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>
+              ایران
+            </span>
           </div>
         </div>
 
-        <!-- کارت کاوشگر: عکس پروفایل بزرگ به‌عنوان تصویر اصلی کارت -->
-        <div class="relative max-w-md w-full mx-auto" data-reveal style="--d:200ms">
-          <div class="card-brutal rotate-2 hover:rotate-0 transition-transform duration-300 overflow-hidden">
+        <!-- کارت یکپارچه: عکس پروفایل بزرگ + شناسنامه کاوش -->
+        <div class="relative" data-reveal style="--d:150ms">
+          <article class="pass card-brutal overflow-hidden rotate-1 hover:rotate-0 transition-transform duration-300">
+
             <div class="bg-accent text-accent-ink border-b-3 border-ink px-4 py-2.5 flex items-center justify-between">
-              <span class="font-black">کارت کاوشگر</span>
-              <span class="font-mono text-xs font-bold" dir="ltr">EXPLORER PASS</span>
+              <span class="font-black flex items-center gap-2">
+                <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mountain"/></svg>
+                کارت کاوشگر
+              </span>
+              <span class="font-mono text-[11px] font-bold" dir="ltr">EXPLORER PASS</span>
             </div>
 
-            <!-- 📷 عکس پروفایل بزرگ:
-                 فایل عکس را با نام profile.jpg در پوشه images کنار index.html بگذار.
-                 عکس مربعی (مثلاً ۸۰۰×۸۰۰) بهترین نتیجه را می‌دهد؛ عکس‌های غیرمربع
-                 هم به‌صورت خودکار وسط‌چین و پُر (object-cover) نمایش داده می‌شوند.
-                 اگر فایل موجود نباشد، img حذف می‌شود و placeholder زیر دیده می‌شود. -->
-            <div class="relative aspect-square border-b-3 border-ink overflow-hidden bg-sun">
-              <!-- placeholder تا زمان آپلود عکس -->
-              <div class="absolute inset-0 photo-ph grid place-items-center">
-                <div class="text-center text-ink-fixed">
-                  <span class="block text-7xl" aria-hidden="true">👨‍💻</span>
-                  <p class="font-black mt-3">جای عکس من!</p>
-                  <p class="font-mono text-xs font-bold mt-1 opacity-70" dir="ltr">images/profile.jpg</p>
+            <svg viewBox="0 0 400 130" class="block w-full h-auto border-b-3 border-ink" role="img" aria-label="تصویرسازی خط‌الرأس کوهستان">
+              <rect width="400" height="130" fill="#7CC7FF"/>
+              <circle cx="336" cy="34" r="20" fill="#FFC93C" stroke="#141414" stroke-width="3"/>
+              <rect x="26" y="20" width="72" height="16" rx="8" fill="#FFF6E5" stroke="#141414" stroke-width="3"/>
+              <rect x="120" y="44" width="54" height="14" rx="7" fill="#FFF6E5" stroke="#141414" stroke-width="3"/>
+              <path d="M212 26 q6 -7 12 0 M232 20 q6 -7 12 0" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+              <polygon points="0,130 90,42 180,130" fill="#2F9E44" stroke="#141414" stroke-width="3" stroke-linejoin="round"/>
+              <polygon points="110,130 230,26 350,130" fill="#1B6B3A" stroke="#141414" stroke-width="3" stroke-linejoin="round"/>
+              <polygon points="208,52 230,26 252,52 242,60 230,50 218,60" fill="#FFF6E5" stroke="#141414" stroke-width="2.5" stroke-linejoin="round"/>
+              <polygon points="300,130 360,70 400,130" fill="#2F9E44" stroke="#141414" stroke-width="3" stroke-linejoin="round"/>
+              <rect x="0" y="118" width="400" height="12" fill="#A3E635" stroke="#141414" stroke-width="3"/>
+            </svg>
+
+            <!-- عکس پروفایل: بزرگ، چسب‌خورده روی منظره -->
+            <div class="pass-photo-wrap">
+              <div class="pass-photo">
+                <span class="pass-tape" aria-hidden="true"></span>
+                <div class="pass-photo-inner">
+                  <div class="profile-placeholder" aria-hidden="true">
+                    <svg class="ico ico-hero" viewBox="0 0 24 24"><use href="#i-user"/></svg>
+                    <span class="font-mono text-xs font-bold tracking-widest opacity-60" dir="ltr">REZA BAYAT</span>
+                  </div>
+                  <img src="assets/profile.jpg" alt="عکس پروفایل رضا بیات" class="profile-img" onerror="this.remove()">
                 </div>
               </div>
-              <!-- عکس واقعی (وقتی فایل موجود باشد روی placeholder را می‌پوشاند) -->
-              <img src="assets/profile.jpg" alt="عکس پروفایل رضا بیات"
-                   class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 hover:scale-105"
-                   onerror="this.remove()">
-              <!-- مهر گوشه عکس -->
-              <span class="absolute top-3 left-3 stamp !text-xs bg-surface text-ink -rotate-3">📷 PHOTO ✓</span>
             </div>
 
-            <div class="p-4">
-              <div class="flex items-center justify-between">
-                <p class="font-black text-xl">رضا بیات</p>
-                <p class="font-mono text-xs font-bold opacity-60" dir="ltr">FULL-STACK</p>
+            <div class="pass-body p-5 pt-4">
+              <div class="flex items-start justify-between gap-3">
+                <div class="min-w-0">
+                  <h2 class="font-black text-2xl leading-tight">رضا بیات</h2>
+                  <p class="font-mono text-[11px] font-bold opacity-60 mt-1" dir="ltr">FULL-STACK DEVELOPER</p>
+                </div>
+                <span class="pass-chip" title="VERIFIED" aria-hidden="true"></span>
               </div>
-              <div class="flex flex-wrap gap-2 mt-3">
-                <span class="stamp !text-xs bg-py text-white">PYTHON ✓</span>
-                <span class="stamp !text-xs bg-dj text-ink-fixed">DJANGO ✓</span>
-                <span class="stamp !text-xs bg-wp text-ink-fixed">WP ✓</span>
-                <span class="stamp !text-xs bg-sun text-ink-fixed">EDU ✓</span>
-                <span class="stamp !text-xs bg-info text-white">SYS ✓</span>
+
+              <div class="flex flex-wrap gap-1.5 mt-4">
+                <span class="stamp !text-[11px] !px-2 bg-py text-white"><svg class="ico ico-xs" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-terminal"/></svg>PYTHON<svg class="ico ico-xs" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span>
+                <span class="stamp !text-[11px] !px-2 bg-dj text-ink-fixed"><svg class="ico ico-xs" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-server"/></svg>DJANGO<svg class="ico ico-xs" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span>
+                <span class="stamp !text-[11px] !px-2 bg-wp text-ink-fixed"><svg class="ico ico-xs" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-globe"/></svg>WP<svg class="ico ico-xs" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span>
+                <span class="stamp !text-[11px] !px-2 bg-sun text-ink-fixed"><svg class="ico ico-xs" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-graduation"/></svg>EDU<svg class="ico ico-xs" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span>
+                <span class="stamp !text-[11px] !px-2 bg-info text-white"><svg class="ico ico-xs" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-building"/></svg>SYS<svg class="ico ico-xs" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span>
               </div>
+
+              <div class="grid grid-cols-2 border-2 border-ink mt-4 bg-surface">
+                <div class="pass-cell">
+                  <p class="text-[10px] font-bold opacity-55 flex items-center gap-1">
+                    <svg class="ico ico-xs" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>
+                    منطقه کاوش
+                  </p>
+                  <p class="font-black text-sm mt-0.5">ایران · وب</p>
+                </div>
+                <div class="pass-cell">
+                  <p class="text-[10px] font-bold opacity-55 flex items-center gap-1">
+                    <svg class="ico ico-xs" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-activity"/></svg>
+                    وضعیت
+                  </p>
+                  <p class="font-black text-sm mt-0.5 flex items-center gap-1.5">
+                    <span class="w-2 h-2 bg-success border border-ink inline-block animate-pulse"></span>
+                    فعال
+                  </p>
+                </div>
+              </div>
+
               <div class="barcode mt-4 border-2 border-ink" aria-hidden="true"></div>
-              <p class="font-mono text-[10px] mt-1.5 opacity-60" dir="ltr">RB-1405-FS · IRAN</p>
+              <div class="flex items-center justify-between mt-1.5 font-mono text-[10px] font-bold opacity-60" dir="ltr">
+                <span>RB-1405-FS</span>
+                <span>ISSUED 1405 · IRAN</span>
+              </div>
             </div>
-          </div>
+          </article>
+
           <!-- استیکرهای شناور با پارالاکس -->
-          <div class="absolute -top-5 -right-4 w-14 h-14 grid place-items-center bg-py text-white border-3 border-ink shadow-brutal text-2xl"
-               :style="'transform:translateY('+(reduce?0:scrollY*-0.06)+'px) rotate(6deg)'" aria-hidden="true">🐍</div>
-          <div class="absolute -bottom-6 -left-5 w-14 h-14 grid place-items-center bg-web border-3 border-ink shadow-brutal text-2xl"
-               :style="'transform:translateY('+(reduce?0:scrollY*-0.03)+'px) rotate(-6deg)'" aria-hidden="true">📷</div>
-          <div class="absolute top-1/3 -left-9 w-12 h-12 hidden sm:grid place-items-center bg-sun border-3 border-ink shadow-brutal text-xl"
-               :style="'transform:translateY('+(reduce?0:scrollY*-0.08)+'px) rotate(3deg)'" aria-hidden="true">🏔️</div>
+          <div class="absolute -top-6 -right-3 w-14 h-14 tile bg-py text-white z-10"
+               :style="'transform:translateY('+(reduce?0:scrollY*-0.06)+'px) rotate(6deg)'" aria-hidden="true">
+            <svg class="ico ico-lg" viewBox="0 0 24 24"><use href="#i-terminal"/></svg>
+          </div>
+          <div class="absolute -bottom-7 -left-4 w-14 h-14 tile bg-web text-ink-fixed z-10"
+               :style="'transform:translateY('+(reduce?0:scrollY*-0.03)+'px) rotate(-6deg)'" aria-hidden="true">
+            <svg class="ico ico-lg" viewBox="0 0 24 24"><use href="#i-camera"/></svg>
+          </div>
+          <div class="absolute top-1/2 -left-7 w-12 h-12 hidden xl:grid tile bg-sun text-ink-fixed z-10"
+               :style="'transform:translateY('+(reduce?0:scrollY*-0.08)+'px) rotate(3deg)'" aria-hidden="true">
+            <svg class="ico ico-md" viewBox="0 0 24 24"><use href="#i-mountain"/></svg>
+          </div>
         </div>
-      </div>
-    </section>
 
-    <!-- ===== تیکر مهارت‌ها و علایق ===== -->
-    <div class="relative overflow-hidden py-5" aria-label="تیکر مهارت‌ها و علایق">
-      <div class="marquee bg-ink-fixed border-y-3 border-ink -rotate-1 scale-x-105 py-3">
-        <div class="marquee-track" dir="ltr">
-          <div class="flex items-center gap-8 pe-8 whitespace-nowrap font-mono font-bold text-cream text-sm md:text-base">
-            <span>PYTHON</span><span class="text-accent">✦</span><span>DJANGO</span><span class="text-accent">✦</span>
-            <span>FULL-STACK</span><span class="text-accent">✦</span><span>WORDPRESS</span><span class="text-accent">✦</span>
-            <span>آموزش برنامه‌نویسی</span><span class="text-accent">✦</span><span>سیستم‌های سازمانی</span><span class="text-accent">✦</span>
-            <span>AI &amp; TECH</span><span class="text-accent">✦</span>
-            <span>عکاسی</span><span class="text-accent">✦</span><span>نقاشی</span><span class="text-accent">✦</span>
-            <span>طبیعت‌گردی</span><span class="text-accent">✦</span><span>سفر</span><span class="text-accent">✦</span>
-            <span>OPEN SOURCE</span><span class="text-accent">✦</span>
-          </div>
-          <div class="flex items-center gap-8 pe-8 whitespace-nowrap font-mono font-bold text-cream text-sm md:text-base" aria-hidden="true">
-            <span>PYTHON</span><span class="text-accent">✦</span><span>DJANGO</span><span class="text-accent">✦</span>
-            <span>FULL-STACK</span><span class="text-accent">✦</span><span>WORDPRESS</span><span class="text-accent">✦</span>
-            <span>آموزش برنامه‌نویسی</span><span class="text-accent">✦</span><span>سیستم‌های سازمانی</span><span class="text-accent">✦</span>
-            <span>AI &amp; TECH</span><span class="text-accent">✦</span>
-            <span>عکاسی</span><span class="text-accent">✦</span><span>نقاشی</span><span class="text-accent">✦</span>
-            <span>طبیعت‌گردی</span><span class="text-accent">✦</span><span>سفر</span><span class="text-accent">✦</span>
-            <span>OPEN SOURCE</span><span class="text-accent">✦</span>
-          </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== تیکر ===== -->
+  <div class="relative overflow-hidden py-5" aria-label="تیکر مهارت‌ها و علایق">
+    <div class="marquee bg-ink-fixed border-y-3 border-ink -rotate-1 scale-x-105 py-3">
+      <div class="marquee-track" dir="ltr">
+        <div class="flex items-center gap-8 pe-8 whitespace-nowrap font-mono font-bold text-cream text-sm md:text-base">
+          <span>PYTHON</span><span class="mq-dot"></span><span>DJANGO</span><span class="mq-dot"></span>
+          <span>FULL-STACK</span><span class="mq-dot"></span><span>WORDPRESS</span><span class="mq-dot"></span>
+          <span>آموزش برنامه‌نویسی</span><span class="mq-dot"></span><span>سیستم‌های سازمانی</span><span class="mq-dot"></span>
+          <span>AI &amp; TECH</span><span class="mq-dot"></span>
+          <span>عکاسی</span><span class="mq-dot"></span><span>نقاشی</span><span class="mq-dot"></span>
+          <span>طبیعت‌گردی</span><span class="mq-dot"></span><span>سفر</span><span class="mq-dot"></span>
+          <span>OPEN SOURCE</span><span class="mq-dot"></span>
+        </div>
+        <div class="flex items-center gap-8 pe-8 whitespace-nowrap font-mono font-bold text-cream text-sm md:text-base" aria-hidden="true">
+          <span>PYTHON</span><span class="mq-dot"></span><span>DJANGO</span><span class="mq-dot"></span>
+          <span>FULL-STACK</span><span class="mq-dot"></span><span>WORDPRESS</span><span class="mq-dot"></span>
+          <span>آموزش برنامه‌نویسی</span><span class="mq-dot"></span><span>سیستم‌های سازمانی</span><span class="mq-dot"></span>
+          <span>AI &amp; TECH</span><span class="mq-dot"></span>
+          <span>عکاسی</span><span class="mq-dot"></span><span>نقاشی</span><span class="mq-dot"></span>
+          <span>طبیعت‌گردی</span><span class="mq-dot"></span><span>سفر</span><span class="mq-dot"></span>
+          <span>OPEN SOURCE</span><span class="mq-dot"></span>
         </div>
       </div>
     </div>
+  </div>
 
-    <!-- ===== مهارت‌ها با فیلتر زنده ===== -->
-    <section id="skills" class="bg-surface border-y-3 border-ink scroll-mt-28">
-      <div class="wrap py-16 md:py-20">
-        <div class="flex flex-wrap items-end justify-between gap-6" data-reveal>
-          <div>
-            <p class="font-mono text-xs font-bold tracking-widest opacity-60" dir="ltr">01 / SKILLS</p>
-            <h2 class="text-3xl md:text-5xl font-black mt-2">مهارت‌ها</h2>
-            <p class="font-bold opacity-70 mt-2">ابزارها و توانمندی‌هایی که هر روز با آن‌ها می‌سازم.</p>
-          </div>
-          <div class="flex flex-wrap gap-2" role="group" aria-label="فیلتر مهارت‌ها">
-            <button type="button" class="chip-btn" :class="filter==='all' && 'chip-active'" @click="filter='all'">همه</button>
-            <button type="button" class="chip-btn" :class="filter==='backend' && 'chip-active'" @click="filter='backend'">بک‌اند</button>
-            <button type="button" class="chip-btn" :class="filter==='frontend' && 'chip-active'" @click="filter='frontend'">فرانت‌اند</button>
-            <button type="button" class="chip-btn" :class="filter==='cms' && 'chip-active'" @click="filter='cms'">وردپرس</button>
-            <button type="button" class="chip-btn" :class="filter==='teaching' && 'chip-active'" @click="filter='teaching'">آموزش</button>
-            <button type="button" class="chip-btn" :class="filter==='enterprise' && 'chip-active'" @click="filter='enterprise'">سازمانی</button>
-          </div>
-        </div>
-
-        <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-6 mt-10">
-          <article class="card-brutal card-hover overflow-hidden" data-reveal
-                   x-show="filter==='all' || filter==='backend'" x-transition.opacity.duration.250ms>
-            <div class="bg-py border-b-3 border-ink px-4 py-3 flex items-center justify-between">
-              <span class="text-2xl" aria-hidden="true">🐍</span>
-              <span class="font-mono font-bold text-white" dir="ltr">01</span>
-            </div>
-            <div class="p-5">
-              <h3 class="text-xl font-black">Python</h3>
-              <p class="text-sm font-bold opacity-75 mt-2 leading-7">زبان اصلی من؛ کدنویسی تمیز و خوانا برای منطق برنامه‌ها، پردازش داده و خودکارسازی.</p>
-              <div class="flex flex-wrap gap-2 mt-4">
-                <span class="tag">بک‌اند</span><span class="tag">اسکریپت‌نویسی</span><span class="tag">خودکارسازی</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="card-brutal card-hover overflow-hidden" data-reveal style="--d:90ms"
-                   x-show="filter==='all' || filter==='backend'" x-transition.opacity.duration.250ms>
-            <div class="bg-dj border-b-3 border-ink px-4 py-3 flex items-center justify-between">
-              <span class="text-2xl" aria-hidden="true">🌿</span>
-              <span class="font-mono font-bold text-ink-fixed" dir="ltr">02</span>
-            </div>
-            <div class="p-5">
-              <h3 class="text-xl font-black">Django</h3>
-              <p class="text-sm font-bold opacity-75 mt-2 leading-7">ساخت وب‌اپلیکیشن‌های کامل و امن؛ از مدل‌ها و دیتابیس تا پنل مدیریت و احراز هویت.</p>
-              <div class="flex flex-wrap gap-2 mt-4">
-                <span class="tag">ORM</span><span class="tag">پنل مدیریت</span><span class="tag">امنیت</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="card-brutal card-hover overflow-hidden" data-reveal style="--d:180ms"
-                   x-show="filter==='all' || filter==='frontend'" x-transition.opacity.duration.250ms>
-            <div class="bg-web border-b-3 border-ink px-4 py-3 flex items-center justify-between">
-              <span class="text-2xl" aria-hidden="true">🎨</span>
-              <span class="font-mono font-bold text-ink-fixed" dir="ltr">03</span>
-            </div>
-            <div class="p-5">
-              <h3 class="text-xl font-black">طراحی و توسعه وب</h3>
-              <p class="text-sm font-bold opacity-75 mt-2 leading-7">رابط‌های مدرن و ریسپانسیو با HTML، CSS و JavaScript؛ با تمرکز بر سرعت و تجربه کاربری.</p>
-              <div class="flex flex-wrap gap-2 mt-4">
-                <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">RTL</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="card-brutal card-hover overflow-hidden" data-reveal style="--d:270ms"
-                   x-show="filter==='all' || filter==='cms'" x-transition.opacity.duration.250ms>
-            <div class="bg-wp border-b-3 border-ink px-4 py-3 flex items-center justify-between">
-              <span class="text-2xl" aria-hidden="true">🧩</span>
-              <span class="font-mono font-bold text-ink-fixed" dir="ltr">04</span>
-            </div>
-            <div class="p-5">
-              <h3 class="text-xl font-black">WordPress</h3>
-              <p class="text-sm font-bold opacity-75 mt-2 leading-7">راه‌اندازی و سفارشی‌سازی سایت‌های وردپرسی؛ از انتخاب قالب و افزونه تا بهینه‌سازی سرعت.</p>
-              <div class="flex flex-wrap gap-2 mt-4">
-                <span class="tag">قالب</span><span class="tag">افزونه</span><span class="tag">بهینه‌سازی</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="card-brutal card-hover overflow-hidden" data-reveal style="--d:360ms"
-                   x-show="filter==='all' || filter==='teaching'" x-transition.opacity.duration.250ms>
-            <div class="bg-sun border-b-3 border-ink px-4 py-3 flex items-center justify-between">
-              <span class="text-2xl" aria-hidden="true">🎓</span>
-              <span class="font-mono font-bold text-ink-fixed" dir="ltr">05</span>
-            </div>
-            <div class="p-5">
-              <h3 class="text-xl font-black">آموزش برنامه‌نویسی</h3>
-              <p class="text-sm font-bold opacity-75 mt-2 leading-7">تدریس گام‌به‌گام به زبان ساده؛ از مفاهیم پایه تا پروژه‌های واقعی، با تمرین و مثال‌های عملی و قابل اجرا.</p>
-              <div class="flex flex-wrap gap-2 mt-4">
-                <span class="tag">تدریس</span><span class="tag">منتورینگ</span><span class="tag">محتوای آموزشی</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="card-brutal card-hover overflow-hidden" data-reveal style="--d:450ms"
-                   x-show="filter==='all' || filter==='enterprise'" x-transition.opacity.duration.250ms>
-            <div class="bg-info border-b-3 border-ink px-4 py-3 flex items-center justify-between">
-              <span class="text-2xl" aria-hidden="true">🏢</span>
-              <span class="font-mono font-bold text-white" dir="ltr">06</span>
-            </div>
-            <div class="p-5">
-              <h3 class="text-xl font-black">طراحی و پیاده‌سازی سیستم‌های سازمانی</h3>
-              <p class="text-sm font-bold opacity-75 mt-2 leading-7">از تحلیل نیازمندی و طراحی معماری تا پیاده‌سازی؛ سیستم‌های مالی، انبار و اتوماسیون سازمانی به‌صورت یکپارچه و امن.</p>
-              <div class="flex flex-wrap gap-2 mt-4">
-                <span class="tag">تحلیل نیازمندی</span><span class="tag">معماری</span><span class="tag">یکپارچه‌سازی</span>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== پروژه‌های متن‌باز ===== -->
-    <section id="projects" class="scroll-mt-28">
-      <div class="wrap py-16 md:py-20">
-        <div class="flex flex-wrap items-end justify-between gap-6" data-reveal>
-          <div>
-            <p class="font-mono text-xs font-bold tracking-widest opacity-60" dir="ltr">02 / OPEN SOURCE</p>
-            <h2 class="text-3xl md:text-5xl font-black mt-2">بسته‌های متن‌باز</h2>
-            <p class="font-bold opacity-70 mt-2">ابزارهایی برای توسعه‌دهندگان جنگو که ساخته‌ام و نگه‌داری می‌کنم.</p>
-          </div>
-          <span class="stamp rotate-2 bg-success text-ink-fixed">۳۹ مشارکت در سال گذشته</span>
-        </div>
-
-        <div class="grid sm:grid-cols-2 xl:grid-cols-4 gap-6 mt-10">
-          <a href="https://github.com/reza-bayat/django-robots-txt" target="_blank" rel="noopener noreferrer"
-             class="card-brutal card-hover block p-5" data-reveal>
-            <div class="flex items-center justify-between gap-2">
-              <span class="font-mono text-sm font-bold truncate" dir="ltr">django-robots-txt</span><span aria-hidden="true">↗</span>
-            </div>
-            <div class="h-2.5 w-14 bg-py border-2 border-ink my-4"></div>
-            <p class="text-sm font-bold leading-7">تولید و مدیریت داینامیک فایل robots.txt در پروژه‌های Django.</p>
-            <div class="flex items-center justify-between mt-4 font-mono text-xs font-bold">
-              <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-py border-2 border-ink"></span>Python</span>
-              <span class="opacity-60">GitHub</span>
-            </div>
-          </a>
-
-          <a href="https://github.com/reza-bayat/django-maintenance-mode" target="_blank" rel="noopener noreferrer"
-             class="card-brutal card-hover block p-5" data-reveal style="--d:90ms">
-            <div class="flex items-center justify-between gap-2">
-              <span class="font-mono text-sm font-bold truncate" dir="ltr">django-maintenance-mode</span><span aria-hidden="true">↗</span>
-            </div>
-            <div class="h-2.5 w-14 bg-wp border-2 border-ink my-4"></div>
-            <p class="text-sm font-bold leading-7">مدیریت آسان حالت تعمیر و نگهداری در وب‌سایت‌های Django.</p>
-            <div class="flex items-center justify-between mt-4 font-mono text-xs font-bold">
-              <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-py border-2 border-ink"></span>Python</span>
-              <span class="opacity-60">GitHub</span>
-            </div>
-          </a>
-
-          <a href="https://github.com/reza-bayat/django-flexible-breadcrumbs" target="_blank" rel="noopener noreferrer"
-             class="card-brutal card-hover block p-5" data-reveal style="--d:180ms">
-            <div class="flex items-center justify-between gap-2">
-              <span class="font-mono text-sm font-bold truncate" dir="ltr">django-flexible-breadcrumbs</span><span aria-hidden="true">↗</span>
-            </div>
-            <div class="h-2.5 w-14 bg-web border-2 border-ink my-4"></div>
-            <p class="text-sm font-bold leading-7">پکیجی انعطاف‌پذیر برای مدیریت و نمایش breadcrumb‌ها.</p>
-            <div class="flex items-center justify-between mt-4 font-mono text-xs font-bold">
-              <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-web border-2 border-ink"></span>HTML</span>
-              <span class="opacity-60">GitHub</span>
-            </div>
-          </a>
-
-          <a href="https://github.com/reza-bayat/django-content-tracker" target="_blank" rel="noopener noreferrer"
-             class="card-brutal card-hover block p-5" data-reveal style="--d:270ms">
-            <div class="flex items-center justify-between gap-2">
-              <span class="font-mono text-sm font-bold truncate" dir="ltr">django-content-tracker</span><span aria-hidden="true">↗</span>
-            </div>
-            <div class="h-2.5 w-14 bg-dj border-2 border-ink my-4"></div>
-            <p class="text-sm font-bold leading-7">ردیابی تعامل کاربران با محتوا در وب‌سایت‌های Django.</p>
-            <div class="flex items-center justify-between mt-4 font-mono text-xs font-bold">
-              <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-py border-2 border-ink"></span>Python</span>
-              <span class="opacity-60">GitHub</span>
-            </div>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== علایق: دیجیتال + پولارویدها + چک‌لیست کوله‌پشتی ===== -->
-    <section id="interests" class="bg-tint border-y-3 border-ink scroll-mt-28">
-      <div class="wrap py-16 md:py-20">
-
-        <div class="flex flex-wrap items-end justify-between gap-6" data-reveal>
-          <div>
-            <p class="font-mono text-xs font-bold tracking-widest opacity-60" dir="ltr">03 / INTERESTS</p>
-            <h2 class="text-3xl md:text-5xl font-black mt-2">علایق من</h2>
-            <p class="font-bold opacity-70 mt-2 max-w-xl leading-8">از کد و هوش مصنوعی تا رنگ، کوه و جاده؛ این‌ها چیزهایی هستند که وقتم را با عشق پر می‌کنند.</p>
-          </div>
-          <span class="stamp rotate-2 bg-sun text-ink-fixed">۷ علاقه، یک آدم کنجکاو</span>
-        </div>
-
-        <!-- علایق دیجیتال -->
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
-          <article class="card-brutal card-hover p-5 flex items-start gap-4" data-reveal>
-            <span class="w-14 h-14 shrink-0 grid place-items-center bg-py border-3 border-ink shadow-brutal-sm text-2xl" aria-hidden="true">💻</span>
-            <div>
-              <h3 class="font-black text-lg">برنامه‌نویسی</h3>
-              <p class="text-sm font-bold opacity-75 mt-1 leading-7">کدنویسی برایم فقط شغل نیست؛ سرگرمی است. از ساخت ابزارهای کوچک تا کاوش در زبان‌ها و الگوهای تازه.</p>
-            </div>
-          </article>
-
-          <article class="card-brutal card-hover p-5 flex items-start gap-4" data-reveal style="--d:90ms">
-            <span class="w-14 h-14 shrink-0 grid place-items-center bg-info border-3 border-ink shadow-brutal-sm text-2xl" aria-hidden="true">🤖</span>
-            <div>
-              <h3 class="font-black text-lg">هوش مصنوعی</h3>
-              <p class="text-sm font-bold opacity-75 mt-1 leading-7">موج AI را دنبال می‌کنم و به کار می‌گیرم؛ از مدل‌های زبانی تا خودکارسازی هوشمند کارهای روزمره.</p>
-            </div>
-          </article>
-
-          <article class="card-brutal card-hover p-5 flex items-start gap-4" data-reveal style="--d:180ms">
-            <span class="w-14 h-14 shrink-0 grid place-items-center bg-wp border-3 border-ink shadow-brutal-sm text-2xl" aria-hidden="true">🚀</span>
-            <div>
-              <h3 class="font-black text-lg">تکنولوژی</h3>
-              <p class="text-sm font-bold opacity-75 mt-1 leading-7">عاشق فهمیدنِ «چطور کار می‌کند»؛ گجت‌ها، فناوری‌های نوظهور و آینده‌ای که در راه است.</p>
-            </div>
-          </article>
-        </div>
-
-        <!-- علایق میدانی: پولارویدها -->
-        <div class="grid sm:grid-cols-2 xl:grid-cols-4 gap-8 mt-12">
-
-          <!-- پولاروید عکاسی -->
-          <figure class="card-brutal p-3 pb-0 -rotate-2 hover:rotate-0 transition-transform duration-300 relative" data-reveal>
-            <span class="absolute -top-3 left-1/2 -translate-x-1/2 w-24 h-6 bg-accent border-2 border-ink -rotate-3" aria-hidden="true"></span>
-            <svg viewBox="0 0 320 220" class="block w-full h-auto border-3 border-ink" role="img" aria-label="تصویرسازی دوربین عکاسی">
-              <rect width="320" height="220" fill="#FFD9E8"/>
-              <polygon points="40,26 46,42 62,42 50,52 54,68 40,58 26,68 30,52 18,42 34,42" fill="#FFC93C" stroke="#141414" stroke-width="3" stroke-linejoin="round"/>
-              <rect x="110" y="48" width="72" height="28" fill="#FF5DA2" stroke="#141414" stroke-width="4"/>
-              <circle cx="232" cy="58" r="9" fill="#A3E635" stroke="#141414" stroke-width="3"/>
-              <rect x="58" y="72" width="204" height="112" rx="10" fill="#FF5DA2" stroke="#141414" stroke-width="5"/>
-              <circle cx="160" cy="128" r="40" fill="#FFF6E5" stroke="#141414" stroke-width="5"/>
-              <circle cx="160" cy="128" r="25" fill="#2563EB" stroke="#141414" stroke-width="4"/>
-              <circle cx="151" cy="119" r="7" fill="#FFF6E5"/>
-              <rect x="216" y="86" width="30" height="19" fill="#FFD400" stroke="#141414" stroke-width="3"/>
-              <path d="M58 96 H30 M290 96 H262" stroke="#141414" stroke-width="5" stroke-linecap="round"/>
-            </svg>
-            <figcaption class="py-3 px-1">
-              <div class="flex items-center justify-between">
-                <span class="font-black text-lg">عکاسی</span>
-                <span class="font-mono text-xs font-bold opacity-60" dir="ltr">35mm · f/1.8</span>
-              </div>
-              <p class="text-xs font-bold opacity-70 mt-1 pb-3">ثبت نور، رنگ و لحظه‌هایی که زود می‌گذرند.</p>
-            </figcaption>
-          </figure>
-
-          <!-- پولاروید نقاشی -->
-          <figure class="card-brutal p-3 pb-0 rotate-2 hover:rotate-0 transition-transform duration-300 relative xl:mt-8" data-reveal style="--d:90ms">
-            <span class="absolute -top-3 left-1/2 -translate-x-1/2 w-24 h-6 bg-accent border-2 border-ink rotate-3" aria-hidden="true"></span>
-            <svg viewBox="0 0 320 220" class="block w-full h-auto border-3 border-ink" role="img" aria-label="تصویرسازی پالت رنگ و قلم‌مو">
-              <rect width="320" height="220" fill="#FFEFD6"/>
-              <polygon points="40,18 44,30 56,30 46,38 50,50 40,42 30,50 34,38 24,30 36,30" fill="#FFD400" stroke="#141414" stroke-width="3" stroke-linejoin="round"/>
-              <ellipse cx="150" cy="125" rx="108" ry="78" fill="#FFF6E5" stroke="#141414" stroke-width="5"/>
-              <circle cx="205" cy="160" r="17" fill="#FFEFD6" stroke="#141414" stroke-width="4"/>
-              <circle cx="92" cy="88" r="13" fill="#FF5DA2" stroke="#141414" stroke-width="4"/>
-              <circle cx="140" cy="66" r="13" fill="#FFD400" stroke="#141414" stroke-width="4"/>
-              <circle cx="192" cy="78" r="13" fill="#3B82F6" stroke="#141414" stroke-width="4"/>
-              <circle cx="232" cy="118" r="13" fill="#10B981" stroke="#141414" stroke-width="4"/>
-              <circle cx="86" cy="150" r="13" fill="#FF7A1A" stroke="#141414" stroke-width="4"/>
-              <circle cx="130" cy="180" r="13" fill="#A3E635" stroke="#141414" stroke-width="4"/>
-              <g transform="rotate(38 268 62)">
-                <rect x="260" y="14" width="16" height="64" fill="#FFC93C" stroke="#141414" stroke-width="4"/>
-                <rect x="260" y="78" width="16" height="12" fill="#9CA3AF" stroke="#141414" stroke-width="3"/>
-                <path d="M260 90 h16 l-8 24 z" fill="#FF5DA2" stroke="#141414" stroke-width="4" stroke-linejoin="round"/>
-              </g>
-            </svg>
-            <figcaption class="py-3 px-1">
-              <div class="flex items-center justify-between">
-                <span class="font-black text-lg">نقاشی</span>
-                <span class="font-mono text-xs font-bold opacity-60" dir="ltr">ACRYLIC · A4</span>
-              </div>
-              <p class="text-xs font-bold opacity-70 mt-1 pb-3">رنگ و بوم؛ جایی که خیال بدون محدودیت اجرا می‌شود.</p>
-            </figcaption>
-          </figure>
-
-          <!-- پولاروید طبیعت‌گردی -->
-          <figure class="card-brutal p-3 pb-0 -rotate-2 hover:rotate-0 transition-transform duration-300 relative" data-reveal style="--d:180ms">
-            <span class="absolute -top-3 left-1/2 -translate-x-1/2 w-24 h-6 bg-accent border-2 border-ink -rotate-3" aria-hidden="true"></span>
-            <svg viewBox="0 0 320 220" class="block w-full h-auto border-3 border-ink" role="img" aria-label="تصویرسازی غروب کوهستان و چادر">
-              <rect width="320" height="220" fill="#FFB35C"/>
-              <circle cx="160" cy="96" r="34" fill="#FF7A1A" stroke="#141414" stroke-width="4"/>
-              <path d="M40 50 q8 -9 16 0 M250 40 q8 -9 16 0" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
-              <polygon points="0,160 90,62 180,160" fill="#14532D" stroke="#141414" stroke-width="4" stroke-linejoin="round"/>
-              <polygon points="130,160 230,52 320,160" fill="#2F9E44" stroke="#141414" stroke-width="4" stroke-linejoin="round"/>
-              <polygon points="208,78 230,52 252,78 240,86 230,76 220,86" fill="#FFF6E5" stroke="#141414" stroke-width="3" stroke-linejoin="round"/>
-              <rect x="0" y="156" width="320" height="64" fill="#7CC7FF" stroke="#141414" stroke-width="4"/>
-              <path d="M30 178 H90 M210 190 H280 M120 204 H180" stroke="#FFF6E5" stroke-width="4" stroke-linecap="round"/>
-              <polygon points="60,156 92,110 124,156" fill="#FFD400" stroke="#141414" stroke-width="4" stroke-linejoin="round"/>
-              <polygon points="84,156 92,132 100,156" fill="#141414"/>
-              <path d="M92 110 V96 H106" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
-            </svg>
-            <figcaption class="py-3 px-1">
-              <div class="flex items-center justify-between">
-                <span class="font-black text-lg">طبیعت‌گردی</span>
-                <span class="font-mono text-xs font-bold opacity-60" dir="ltr">MT. 2,800m</span>
-              </div>
-              <p class="text-xs font-bold opacity-70 mt-1 pb-3">کوه، جنگل و مسیرهای تازه؛ منبع انرژی و الهام.</p>
-            </figcaption>
-          </figure>
-
-          <!-- پولاروید سفر -->
-          <figure class="card-brutal p-3 pb-0 rotate-2 hover:rotate-0 transition-transform duration-300 relative xl:mt-8" data-reveal style="--d:270ms">
-            <span class="absolute -top-3 left-1/2 -translate-x-1/2 w-24 h-6 bg-accent border-2 border-ink rotate-3" aria-hidden="true"></span>
-            <svg viewBox="0 0 320 220" class="block w-full h-auto border-3 border-ink" role="img" aria-label="تصویرسازی چمدان سفر و هواپیمای کاغذی">
-              <rect width="320" height="220" fill="#7CC7FF"/>
-              <rect x="24" y="30" width="70" height="18" rx="9" fill="#FFF6E5" stroke="#141414" stroke-width="3"/>
-              <rect x="210" y="88" width="60" height="16" rx="8" fill="#FFF6E5" stroke="#141414" stroke-width="3"/>
-              <path d="M20 88 C 90 40, 210 34, 292 66" fill="none" stroke="#141414" stroke-width="3" stroke-dasharray="10 8"/>
-              <polygon points="268,50 306,58 274,72" fill="#FFF6E5" stroke="#141414" stroke-width="3" stroke-linejoin="round"/>
-              <path d="M274 72 L281 60" stroke="#141414" stroke-width="3"/>
-              <rect x="0" y="186" width="320" height="34" fill="#A3E635" stroke="#141414" stroke-width="4"/>
-              <path d="M64 118 c-15 0 -24 10 -24 21 c0 15 24 37 24 37 c0 0 24 -22 24 -37 c0 -11 -9 -21 -24 -21 z" fill="#EF4444" stroke="#141414" stroke-width="4" stroke-linejoin="round"/>
-              <circle cx="64" cy="139" r="8" fill="#FFF6E5" stroke="#141414" stroke-width="3"/>
-              <path d="M156 96 V82 h48 V96" fill="none" stroke="#141414" stroke-width="5"/>
-              <rect x="118" y="96" width="124" height="92" rx="10" fill="#FF7A1A" stroke="#141414" stroke-width="5"/>
-              <rect x="138" y="96" width="13" height="92" fill="#FFD400" stroke="#141414" stroke-width="4"/>
-              <rect x="209" y="96" width="13" height="92" fill="#FFD400" stroke="#141414" stroke-width="4"/>
-              <circle cx="180" cy="132" r="14" fill="#FF5DA2" stroke="#141414" stroke-width="3"/>
-              <rect x="166" y="152" width="28" height="17" fill="#A3E635" stroke="#141414" stroke-width="3" transform="rotate(-8 180 160)"/>
-            </svg>
-            <figcaption class="py-3 px-1">
-              <div class="flex items-center justify-between">
-                <span class="font-black text-lg">سفر</span>
-                <span class="font-mono text-xs font-bold opacity-60" dir="ltr">ON THE ROAD ✈</span>
-              </div>
-              <p class="text-xs font-bold opacity-70 mt-1 pb-3">شهرها، جاده‌ها و فرهنگ‌های تازه؛ هر سفر یک کلاس درس است.</p>
-            </figcaption>
-          </figure>
-        </div>
-
-        <!-- ===== چک‌لیست کوله‌پشتی: موارد ضروری و واقعی ===== -->
-        <div class="card-brutal p-5 md:p-6 mt-12" data-reveal>
-          <div class="flex flex-wrap items-center justify-between gap-3">
-            <h3 class="font-black text-xl">🎒 چک‌لیست کوله‌پشتی</h3>
-            <button type="button" class="chip-btn !text-xs" @click="resetGear()">از نو ↺</button>
-          </div>
-          <p class="text-xs font-bold opacity-60 mt-1">بر اساس اصول ده‌گانه کوهنوردی + تجربه عکاسی در طبیعت؛ روی هر مورد بزن تا آماده شود.</p>
-
-          <div class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-2 mt-4">
-            <template x-for="g in gear" :key="g.label">
-              <button type="button"
-                      class="border-2 border-ink px-3 py-2 text-sm font-bold flex items-center gap-2 transition-all text-start"
-                      :class="g.done ? 'bg-accent text-accent-ink shadow-brutal-sm translate-x-[2px] translate-y-[2px]' : 'bg-surface hover:-translate-y-0.5'"
-                      :aria-pressed="g.done ? 'true' : 'false'" @click="g.done=!g.done">
-                <span aria-hidden="true" x-text="g.icon"></span>
-                <span x-text="g.label"></span>
-                <span class="ms-auto font-black" x-text="g.done ? '✓' : ''"></span>
-              </button>
-            </template>
-          </div>
-
-          <div class="flex items-center gap-4 mt-5">
-            <div class="flex-1 h-4 border-2 border-ink bg-surface overflow-hidden">
-              <div class="h-full bg-success transition-all duration-300" :style="'width:'+(packed/gear.length*100)+'%'"></div>
-            </div>
-            <p class="text-xs font-black whitespace-nowrap" x-text="fa(packed)+' از '+fa(gear.length)+' آماده'"></p>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ===== تماس: فقط لینک و دکمه، بدون فرم ===== -->
-    <section id="contact" class="scroll-mt-28">
-      <div class="wrap py-16 md:py-24">
-        <div class="relative bg-accent text-accent-ink border-4 border-ink shadow-brutal-lg p-8 md:p-14 overflow-hidden" data-reveal>
-          <span class="absolute -left-6 -bottom-12 font-mono text-[11rem] leading-none opacity-10 select-none" dir="ltr" aria-hidden="true">@</span>
-          <span class="stamp bg-surface text-ink">
-            <span class="w-2.5 h-2.5 bg-success border-2 border-ink inline-block animate-pulse"></span>
-            آماده همکاری
-          </span>
-          <h2 class="text-4xl md:text-6xl font-black mt-5">بیا حرف بزنیم!</h2>
-          <p class="mt-4 max-w-xl font-bold opacity-90 leading-8">
-            برای همکاری، پیشنهاد یا یک گفت‌وگوی دوستانه، خوشحال می‌شوم از تو بشنوم.
-          </p>
-          <div class="flex flex-wrap gap-4 mt-8 relative">
-            <a href="https://github.com/reza-bayat" target="_blank" rel="noopener noreferrer" class="btn-brutal btn-dark">
-              <svg viewBox="0 0 16 16" fill="currentColor" class="w-[18px] h-[18px]" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
-              گیت‌هاب من
-            </a>
-            <a :href="'mailto:'+email" class="btn-brutal">✉ ارسال ایمیل</a>
-            <button type="button" class="btn-brutal" :class="copied && 'bg-success text-ink-fixed'" @click="copyEmail()">
-              <span x-text="copied ? 'کپی شد ✓' : 'کپی ایمیل'"></span>
-            </button>
-            <!-- دکمه وب‌سایت: مقدارش از ثابت WEBSITE در پایین فایل می‌آید -->
-            <a :href="website" target="_blank" rel="noopener noreferrer" class="btn-brutal">🌐 وب‌سایت من ↗</a>
-          </div>
-
-          <!-- ===== قسمت آدرس سایت =====
-               برای تغییر آدرس، فقط ثابت WEBSITE را در پایین همین فایل ویرایش کن؛
-               این کادر و دکمه بالا و لینک فوتر خودکار به‌روز می‌شوند. -->
-          <div class="mt-6 inline-flex flex-wrap items-center gap-2 border-3 border-ink bg-surface text-ink px-4 py-2 shadow-brutal-sm">
-            <span class="font-black text-sm">🌐 آدرس سایت:</span>
-            <a :href="website" target="_blank" rel="noopener noreferrer"
-               class="font-mono text-sm font-bold underline decoration-2 underline-offset-4"
-               dir="ltr" x-text="website">https://example.com</a>
-          </div>
-
-          <p class="font-mono text-xs font-bold mt-7 opacity-70" dir="ltr">NO FORMS · NO SPAM · JUST LINKS ✌</p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- ===== فوتر ===== -->
-  <footer class="relative z-10 bg-ink-fixed text-cream border-t-4 border-ink">
-    <div class="wrap py-10 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-start">
-      <div class="flex items-center gap-3">
-        <span class="w-10 h-10 grid place-items-center bg-accent text-accent-ink border-3 border-cream font-black text-lg">ر</span>
+  <!-- ===== مهارت‌ها ===== -->
+  <section id="skills" class="bg-surface border-y-3 border-ink scroll-mt-28">
+    <div class="wrap py-16 md:py-20">
+      <div class="flex flex-wrap items-end justify-between gap-6" data-reveal>
         <div>
-          <p class="font-black">رضا بیات</p>
-          <p class="font-mono text-xs opacity-70" dir="ltr">full-stack developer</p>
+          <p class="font-mono text-xs font-bold tracking-widest opacity-60" dir="ltr">01 / SKILLS</p>
+          <h2 class="text-3xl md:text-5xl font-black mt-2">مهارت‌ها</h2>
+          <p class="font-bold opacity-70 mt-2">ابزارها و توانمندی‌هایی که هر روز با آن‌ها می‌سازم.</p>
+        </div>
+        <div class="flex flex-wrap gap-2" role="group" aria-label="فیلتر مهارت‌ها">
+          <button type="button" class="chip-btn" :class="filter==='all' && 'chip-active'" @click="filter='all'">همه</button>
+          <button type="button" class="chip-btn" :class="filter==='backend' && 'chip-active'" @click="filter='backend'">بک‌اند</button>
+          <button type="button" class="chip-btn" :class="filter==='frontend' && 'chip-active'" @click="filter='frontend'">فرانت‌اند</button>
+          <button type="button" class="chip-btn" :class="filter==='cms' && 'chip-active'" @click="filter='cms'">وردپرس</button>
+          <button type="button" class="chip-btn" :class="filter==='teaching' && 'chip-active'" @click="filter='teaching'">آموزش</button>
+          <button type="button" class="chip-btn" :class="filter==='enterprise' && 'chip-active'" @click="filter='enterprise'">سازمانی</button>
         </div>
       </div>
-      <nav class="flex flex-wrap justify-center gap-5 text-sm font-bold" aria-label="لینک‌های فوتر">
-        <a href="#skills" class="hover:text-accent transition-colors">مهارت‌ها</a>
-        <a href="#projects" class="hover:text-accent transition-colors">پروژه‌ها</a>
-        <a href="#interests" class="hover:text-accent transition-colors">علایق</a>
-        <a href="#contact" class="hover:text-accent transition-colors">تماس</a>
-        <a :href="website" target="_blank" rel="noopener noreferrer" class="hover:text-accent transition-colors">وب‌سایت ↗</a>
-      </nav>
-      <div class="font-mono text-xs opacity-70 space-y-1">
-        <p dir="ltr">HTML5 + Tailwind CSS + Alpine.js</p>
-        <p>© <span id="year">۱۴۰۵</span> رضا بیات · GitHub Pages</p>
+
+      <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-6 mt-10">
+        <article class="card-brutal card-hover overflow-hidden" data-reveal
+                 x-show="filter==='all' || filter==='backend'" x-transition.opacity.duration.250ms>
+          <div class="bg-py text-white border-b-3 border-ink px-4 py-3 flex items-center justify-between">
+            <svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-terminal"/></svg>
+            <span class="font-mono font-bold" dir="ltr">01</span>
+          </div>
+          <div class="p-5">
+            <h3 class="text-xl font-black">Python</h3>
+            <p class="text-sm font-bold opacity-75 mt-2 leading-7">زبان اصلی من؛ کدنویسی تمیز و خوانا برای منطق برنامه‌ها، پردازش داده و خودکارسازی.</p>
+            <div class="flex flex-wrap gap-2 mt-4">
+              <span class="tag">بک‌اند</span><span class="tag">اسکریپت‌نویسی</span><span class="tag">خودکارسازی</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card-brutal card-hover overflow-hidden" data-reveal style="--d:90ms"
+                 x-show="filter==='all' || filter==='backend'" x-transition.opacity.duration.250ms>
+          <div class="bg-dj text-ink-fixed border-b-3 border-ink px-4 py-3 flex items-center justify-between">
+            <svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-server"/></svg>
+            <span class="font-mono font-bold" dir="ltr">02</span>
+          </div>
+          <div class="p-5">
+            <h3 class="text-xl font-black">Django</h3>
+            <p class="text-sm font-bold opacity-75 mt-2 leading-7">ساخت وب‌اپلیکیشن‌های کامل و امن؛ از مدل‌ها و دیتابیس تا پنل مدیریت و احراز هویت.</p>
+            <div class="flex flex-wrap gap-2 mt-4">
+              <span class="tag">ORM</span><span class="tag">پنل مدیریت</span><span class="tag">امنیت</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card-brutal card-hover overflow-hidden" data-reveal style="--d:180ms"
+                 x-show="filter==='all' || filter==='frontend'" x-transition.opacity.duration.250ms>
+          <div class="bg-web text-ink-fixed border-b-3 border-ink px-4 py-3 flex items-center justify-between">
+            <svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-monitor"/></svg>
+            <span class="font-mono font-bold" dir="ltr">03</span>
+          </div>
+          <div class="p-5">
+            <h3 class="text-xl font-black">طراحی و توسعه وب</h3>
+            <p class="text-sm font-bold opacity-75 mt-2 leading-7">رابط‌های مدرن و ریسپانسیو با HTML، CSS و JavaScript؛ با تمرکز بر سرعت و تجربه کاربری.</p>
+            <div class="flex flex-wrap gap-2 mt-4">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">RTL</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card-brutal card-hover overflow-hidden" data-reveal style="--d:270ms"
+                 x-show="filter==='all' || filter==='cms'" x-transition.opacity.duration.250ms>
+          <div class="bg-wp text-ink-fixed border-b-3 border-ink px-4 py-3 flex items-center justify-between">
+            <svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-globe"/></svg>
+            <span class="font-mono font-bold" dir="ltr">04</span>
+          </div>
+          <div class="p-5">
+            <h3 class="text-xl font-black">WordPress</h3>
+            <p class="text-sm font-bold opacity-75 mt-2 leading-7">راه‌اندازی و سفارشی‌سازی سایت‌های وردپرسی؛ از انتخاب قالب و افزونه تا بهینه‌سازی سرعت.</p>
+            <div class="flex flex-wrap gap-2 mt-4">
+              <span class="tag">قالب</span><span class="tag">افزونه</span><span class="tag">بهینه‌سازی</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card-brutal card-hover overflow-hidden" data-reveal style="--d:360ms"
+                 x-show="filter==='all' || filter==='teaching'" x-transition.opacity.duration.250ms>
+          <div class="bg-sun text-ink-fixed border-b-3 border-ink px-4 py-3 flex items-center justify-between">
+            <svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-graduation"/></svg>
+            <span class="font-mono font-bold" dir="ltr">05</span>
+          </div>
+          <div class="p-5">
+            <h3 class="text-xl font-black">آموزش برنامه‌نویسی</h3>
+            <p class="text-sm font-bold opacity-75 mt-2 leading-7">تدریس گام‌به‌گام به زبان ساده؛ از مفاهیم پایه تا پروژه‌های واقعی، با تمرین و مثال‌های عملی و قابل اجرا.</p>
+            <div class="flex flex-wrap gap-2 mt-4">
+              <span class="tag">تدریس</span><span class="tag">منتورینگ</span><span class="tag">محتوای آموزشی</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card-brutal card-hover overflow-hidden" data-reveal style="--d:450ms"
+                 x-show="filter==='all' || filter==='enterprise'" x-transition.opacity.duration.250ms>
+          <div class="bg-info text-white border-b-3 border-ink px-4 py-3 flex items-center justify-between">
+            <svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-building"/></svg>
+            <span class="font-mono font-bold" dir="ltr">06</span>
+          </div>
+          <div class="p-5">
+            <h3 class="text-xl font-black">طراحی و پیاده‌سازی سیستم‌های سازمانی</h3>
+            <p class="text-sm font-bold opacity-75 mt-2 leading-7">از تحلیل نیازمندی و طراحی معماری تا پیاده‌سازی؛ سیستم‌های مالی، انبار و اتوماسیون سازمانی به‌صورت یکپارچه و امن.</p>
+            <div class="flex flex-wrap gap-2 mt-4">
+              <span class="tag">تحلیل نیازمندی</span><span class="tag">معماری</span><span class="tag">یکپارچه‌سازی</span>
+            </div>
+          </div>
+        </article>
       </div>
     </div>
-  </footer>
+  </section>
 
-  <!-- بازگشت به بالا -->
-  <button type="button" class="icon-btn fixed bottom-5 left-5 z-50 !bg-accent !text-accent-ink"
-          x-show="showTop" x-cloak x-transition.opacity
-          @click="window.scrollTo({top:0,behavior:'smooth'})" aria-label="بازگشت به بالا">↑</button>
+  <!-- ===== پروژه‌ها ===== -->
+  <section id="projects" class="scroll-mt-28">
+    <div class="wrap py-16 md:py-20">
+      <div class="flex flex-wrap items-end justify-between gap-6" data-reveal>
+        <div>
+          <p class="font-mono text-xs font-bold tracking-widest opacity-60" dir="ltr">02 / OPEN SOURCE</p>
+          <h2 class="text-3xl md:text-5xl font-black mt-2">بسته‌های متن‌باز</h2>
+          <p class="font-bold opacity-70 mt-2">ابزارهایی برای توسعه‌دهندگان جنگو که ساخته‌ام و نگه‌داری می‌کنم.</p>
+        </div>
+        <span class="stamp rotate-2 bg-success text-ink-fixed">
+          <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-git-commit"/></svg>
+          ۳۹ مشارکت در سال گذشته
+        </span>
+      </div>
 
-  <script>
-    /* ==========================================================
-       منطق صفحه — Alpine.js
-       ========================================================== */
-    const EMAIL   = 'mrrezabayat@gmail.com';   // ✅ ایمیل واقعی
-    const WEBSITE = 'https://example.com';     // ← آدرس سایت خود را اینجا قرار دهید (بعداً اصلاح کنید)
+      <div class="grid sm:grid-cols-2 xl:grid-cols-4 gap-6 mt-10">
+        <a href="https://github.com/reza-bayat/django-robots-txt" target="_blank" rel="noopener noreferrer"
+           class="card-brutal card-hover block p-5" data-reveal>
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-mono text-sm font-bold truncate" dir="ltr">django-robots-txt</span>
+            <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+          </div>
+          <div class="h-2.5 w-14 bg-py border-2 border-ink my-4"></div>
+          <p class="text-sm font-bold leading-7">تولید و مدیریت داینامیک فایل robots.txt در پروژه‌های Django.</p>
+          <div class="flex items-center justify-between mt-4 font-mono text-xs font-bold">
+            <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-py border-2 border-ink"></span>Python</span>
+            <span class="opacity-60 flex items-center gap-1"><svg class="ico ico-xs" viewBox="0 0 16 16" aria-hidden="true"><use href="#i-github"/></svg>GitHub</span>
+          </div>
+        </a>
 
-    const ACCENTS = [
-      { name: 'زرد',    hex: '#FFD400', ink: '#141414' },
-      { name: 'صورتی', hex: '#FF5DA2', ink: '#141414' },
-      { name: 'آبی',   hex: '#2563EB', ink: '#FFFFFF' },
-      { name: 'لایم',  hex: '#A3E635', ink: '#141414' },
-      { name: 'نارنجی',hex: '#FF7A1A', ink: '#141414' }
-    ];
+        <a href="https://github.com/reza-bayat/django-maintenance-mode" target="_blank" rel="noopener noreferrer"
+           class="card-brutal card-hover block p-5" data-reveal style="--d:90ms">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-mono text-sm font-bold truncate" dir="ltr">django-maintenance-mode</span>
+            <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+          </div>
+          <div class="h-2.5 w-14 bg-wp border-2 border-ink my-4"></div>
+          <p class="text-sm font-bold leading-7">مدیریت آسان حالت تعمیر و نگهداری در وب‌سایت‌های Django.</p>
+          <div class="flex items-center justify-between mt-4 font-mono text-xs font-bold">
+            <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-py border-2 border-ink"></span>Python</span>
+            <span class="opacity-60 flex items-center gap-1"><svg class="ico ico-xs" viewBox="0 0 16 16" aria-hidden="true"><use href="#i-github"/></svg>GitHub</span>
+          </div>
+        </a>
 
-    function lsGet(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }
-    function lsSet(k,v){ try { localStorage.setItem(k,v); } catch(e){} }
+        <a href="https://github.com/reza-bayat/django-flexible-breadcrumbs" target="_blank" rel="noopener noreferrer"
+           class="card-brutal card-hover block p-5" data-reveal style="--d:180ms">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-mono text-sm font-bold truncate" dir="ltr">django-flexible-breadcrumbs</span>
+            <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+          </div>
+          <div class="h-2.5 w-14 bg-web border-2 border-ink my-4"></div>
+          <p class="text-sm font-bold leading-7">پکیجی انعطاف‌پذیر برای مدیریت و نمایش breadcrumb‌ها.</p>
+          <div class="flex items-center justify-between mt-4 font-mono text-xs font-bold">
+            <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-web border-2 border-ink"></span>HTML</span>
+            <span class="opacity-60 flex items-center gap-1"><svg class="ico ico-xs" viewBox="0 0 16 16" aria-hidden="true"><use href="#i-github"/></svg>GitHub</span>
+          </div>
+        </a>
 
-    function page(){
-      const savedAccent = parseInt(lsGet('rb-accent') || '0', 10);
-      return {
-        menu:false,
-        ink: lsGet('rb-ink') === '1',
-        accentIdx: (savedAccent >= 0 && savedAccent < ACCENTS.length) ? savedAccent : 0,
-        accents: ACCENTS,
-        email: EMAIL,
-        website: WEBSITE,
-        filter:'all',
-        copied:false, _copyTimer:null,
-        active:'home', progress:0, showTop:false, scrollY:0, _raf:false,
-        reduce: window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+        <a href="https://github.com/reza-bayat/django-content-tracker" target="_blank" rel="noopener noreferrer"
+           class="card-brutal card-hover block p-5" data-reveal style="--d:270ms">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-mono text-sm font-bold truncate" dir="ltr">django-content-tracker</span>
+            <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+          </div>
+          <div class="h-2.5 w-14 bg-dj border-2 border-ink my-4"></div>
+          <p class="text-sm font-bold leading-7">ردیابی تعامل کاربران با محتوا در وب‌سایت‌های Django.</p>
+          <div class="flex items-center justify-between mt-4 font-mono text-xs font-bold">
+            <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-py border-2 border-ink"></span>Python</span>
+            <span class="opacity-60 flex items-center gap-1"><svg class="ico ico-xs" viewBox="0 0 16 16" aria-hidden="true"><use href="#i-github"/></svg>GitHub</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
 
-        /* 🎒 چک‌لیست واقعی کوهنوردی/طبیعت‌گردی (اصول ده‌گانه + لوازم عکاسی) */
-        gear:[
-          { icon:'💧', label:'آب کافی',          done:false },
-          { icon:'🥜', label:'خوراکی انرژی‌زا',   done:false },
-          { icon:'🧭', label:'نقشه آفلاین',      done:false },
-          { icon:'🔦', label:'هدلایت و باتری',   done:false },
-          { icon:'⛑️', label:'کمک‌های اولیه',    done:false },
-          { icon:'🧥', label:'بارانی و لایه گرم', done:false },
-          { icon:'🧴', label:'ضدآفتاب',          done:false },
-          { icon:'🕶️', label:'کلاه و عینک',      done:false },
-          { icon:'🔥', label:'فندک و کبریت',     done:false },
-          { icon:'🔪', label:'چاقوی چندکاره',    done:false },
-          { icon:'🔋', label:'پاوربانک',         done:false },
-          { icon:'📷', label:'دوربین و باتری',   done:false },
-          { icon:'🧦', label:'جوراب اضافه',      done:false },
-          { icon:'📣', label:'سوت نجات',         done:false },
-          { icon:'🗑️', label:'کیسه زباله',       done:false },
-          { icon:'💵', label:'پول نقد و مدارک',  done:false }
-        ],
+  <!-- ===== علایق ===== -->
+  <section id="interests" class="bg-tint border-y-3 border-ink scroll-mt-28">
+    <div class="wrap py-16 md:py-20">
 
-        get accent(){ return this.accents[this.accentIdx]; },
-        get packed(){ return this.gear.filter(g => g.done).length; },
-        fa(n){ return Number(n).toLocaleString('fa-IR'); },
+      <div class="flex flex-wrap items-end justify-between gap-6" data-reveal>
+        <div>
+          <p class="font-mono text-xs font-bold tracking-widest opacity-60" dir="ltr">03 / INTERESTS</p>
+          <h2 class="text-3xl md:text-5xl font-black mt-2">علایق من</h2>
+          <p class="font-bold opacity-70 mt-2 max-w-xl leading-8">از کد و هوش مصنوعی تا رنگ، کوه و جاده؛ این‌ها چیزهایی هستند که وقتم را با عشق پر می‌کنند.</p>
+        </div>
+        <span class="stamp rotate-2 bg-sun text-ink-fixed">
+          <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkles"/></svg>
+          ۷ علاقه، یک آدم کنجکاو
+        </span>
+      </div>
 
-        init(){
-          this.applyTheme();
-          this.$watch('ink', () => { this.applyTheme(); lsSet('rb-ink', this.ink ? '1' : '0'); });
-          this.$watch('accentIdx', () => { this.applyTheme(); lsSet('rb-accent', String(this.accentIdx)); });
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
+        <article class="card-brutal card-hover p-5 flex items-start gap-4" data-reveal>
+          <span class="w-14 h-14 tile bg-py text-white" aria-hidden="true">
+            <svg class="ico ico-lg" viewBox="0 0 24 24"><use href="#i-code"/></svg>
+          </span>
+          <div>
+            <h3 class="font-black text-lg">برنامه‌نویسی</h3>
+            <p class="text-sm font-bold opacity-75 mt-1 leading-7">کدنویسی برایم فقط شغل نیست؛ سرگرمی است. از ساخت ابزارهای کوچک تا کاوش در زبان‌ها و الگوهای تازه.</p>
+          </div>
+        </article>
 
-          /* ورود پلکانی؛ اگر Alpine اجرا نشود محتوا هرگز پنهان نمی‌ماند */
-          const els = document.querySelectorAll('[data-reveal]');
-          if (!this.reduce && 'IntersectionObserver' in window) {
-            document.documentElement.classList.add('reveal-ready');
-            const io = new IntersectionObserver((entries) => {
-              entries.forEach(e => {
-                if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
-              });
-            }, { threshold:.12, rootMargin:'0px 0px -40px 0px' });
-            els.forEach(el => io.observe(el));
+        <article class="card-brutal card-hover p-5 flex items-start gap-4" data-reveal style="--d:90ms">
+          <span class="w-14 h-14 tile bg-info text-white" aria-hidden="true">
+            <svg class="ico ico-lg" viewBox="0 0 24 24"><use href="#i-bot"/></svg>
+          </span>
+          <div>
+            <h3 class="font-black text-lg">هوش مصنوعی</h3>
+            <p class="text-sm font-bold opacity-75 mt-1 leading-7">موج AI را دنبال می‌کنم و به کار می‌گیرم؛ از مدل‌های زبانی تا خودکارسازی هوشمند کارهای روزمره.</p>
+          </div>
+        </article>
+
+        <article class="card-brutal card-hover p-5 flex items-start gap-4" data-reveal style="--d:180ms">
+          <span class="w-14 h-14 tile bg-wp text-ink-fixed" aria-hidden="true">
+            <svg class="ico ico-lg" viewBox="0 0 24 24"><use href="#i-rocket"/></svg>
+          </span>
+          <div>
+            <h3 class="font-black text-lg">تکنولوژی</h3>
+            <p class="text-sm font-bold opacity-75 mt-1 leading-7">عاشق فهمیدنِ «چطور کار می‌کند»؛ گجت‌ها، فناوری‌های نوظهور و آینده‌ای که در راه است.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="grid sm:grid-cols-2 xl:grid-cols-4 gap-8 mt-12">
+
+        <figure class="card-brutal p-3 pb-0 -rotate-2 hover:rotate-0 transition-transform duration-300 relative" data-reveal>
+          <span class="absolute -top-3 left-1/2 -translate-x-1/2 w-24 h-6 bg-accent border-2 border-ink -rotate-3" aria-hidden="true"></span>
+          <svg viewBox="0 0 320 220" class="block w-full h-auto border-3 border-ink" role="img" aria-label="تصویرسازی دوربین عکاسی">
+            <rect width="320" height="220" fill="#FFD9E8"/>
+            <polygon points="40,26 46,42 62,42 50,52 54,68 40,58 26,68 30,52 18,42 34,42" fill="#FFC93C" stroke="#141414" stroke-width="3" stroke-linejoin="round"/>
+            <rect x="110" y="48" width="72" height="28" fill="#FF5DA2" stroke="#141414" stroke-width="4"/>
+            <circle cx="232" cy="58" r="9" fill="#A3E635" stroke="#141414" stroke-width="3"/>
+            <rect x="58" y="72" width="204" height="112" rx="10" fill="#FF5DA2" stroke="#141414" stroke-width="5"/>
+            <circle cx="160" cy="128" r="40" fill="#FFF6E5" stroke="#141414" stroke-width="5"/>
+            <circle cx="160" cy="128" r="25" fill="#2563EB" stroke="#141414" stroke-width="4"/>
+            <circle cx="151" cy="119" r="7" fill="#FFF6E5"/>
+            <rect x="216" y="86" width="30" height="19" fill="#FFD400" stroke="#141414" stroke-width="3"/>
+            <path d="M58 96 H30 M290 96 H262" stroke="#141414" stroke-width="5" stroke-linecap="round"/>
+          </svg>
+          <figcaption class="py-3 px-1">
+            <div class="flex items-center justify-between">
+              <span class="font-black text-lg flex items-center gap-2">
+                <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-camera"/></svg>عکاسی
+              </span>
+              <span class="font-mono text-xs font-bold opacity-60" dir="ltr">35mm · f/1.8</span>
+            </div>
+            <p class="text-xs font-bold opacity-70 mt-1 pb-3">ثبت نور، رنگ و لحظه‌هایی که زود می‌گذرند.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="card-brutal p-3 pb-0 rotate-2 hover:rotate-0 transition-transform duration-300 relative xl:mt-8" data-reveal style="--d:90ms">
+          <span class="absolute -top-3 left-1/2 -translate-x-1/2 w-24 h-6 bg-accent border-2 border-ink rotate-3" aria-hidden="true"></span>
+          <svg viewBox="0 0 320 220" class="block w-full h-auto border-3 border-ink" role="img" aria-label="تصویرسازی پالت رنگ و قلم‌مو">
+            <rect width="320" height="220" fill="#FFEFD6"/>
+            <polygon points="40,18 44,30 56,30 46,38 50,50 40,42 30,50 34,38 24,30 36,30" fill="#FFD400" stroke="#141414" stroke-width="3" stroke-linejoin="round"/>
+            <ellipse cx="150" cy="125" rx="108" ry="78" fill="#FFF6E5" stroke="#141414" stroke-width="5"/>
+            <circle cx="205" cy="160" r="17" fill="#FFEFD6" stroke="#141414" stroke-width="4"/>
+            <circle cx="92" cy="88" r="13" fill="#FF5DA2" stroke="#141414" stroke-width="4"/>
+            <circle cx="140" cy="66" r="13" fill="#FFD400" stroke="#141414" stroke-width="4"/>
+            <circle cx="192" cy="78" r="13" fill="#3B82F6" stroke="#141414" stroke-width="4"/>
+            <circle cx="232" cy="118" r="13" fill="#10B981" stroke="#141414" stroke-width="4"/>
+            <circle cx="86" cy="150" r="13" fill="#FF7A1A" stroke="#141414" stroke-width="4"/>
+            <circle cx="130" cy="180" r="13" fill="#A3E635" stroke="#141414" stroke-width="4"/>
+            <g transform="rotate(38 268 62)">
+              <rect x="260" y="14" width="16" height="64" fill="#FFC93C" stroke="#141414" stroke-width="4"/>
+              <rect x="260" y="78" width="16" height="12" fill="#9CA3AF" stroke="#141414" stroke-width="3"/>
+              <path d="M260 90 h16 l-8 24 z" fill="#FF5DA2" stroke="#141414" stroke-width="4" stroke-linejoin="round"/>
+            </g>
+          </svg>
+          <figcaption class="py-3 px-1">
+            <div class="flex items-center justify-between">
+              <span class="font-black text-lg flex items-center gap-2">
+                <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-brush"/></svg>نقاشی
+              </span>
+              <span class="font-mono text-xs font-bold opacity-60" dir="ltr">ACRYLIC · A4</span>
+            </div>
+            <p class="text-xs font-bold opacity-70 mt-1 pb-3">رنگ و بوم؛ جایی که خیال بدون محدودیت اجرا می‌شود.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="card-brutal p-3 pb-0 -rotate-2 hover:rotate-0 transition-transform duration-300 relative" data-reveal style="--d:180ms">
+          <span class="absolute -top-3 left-1/2 -translate-x-1/2 w-24 h-6 bg-accent border-2 border-ink -rotate-3" aria-hidden="true"></span>
+          <svg viewBox="0 0 320 220" class="block w-full h-auto border-3 border-ink" role="img" aria-label="تصویرسازی غروب کوهستان و چادر">
+            <rect width="320" height="220" fill="#FFB35C"/>
+            <circle cx="160" cy="96" r="34" fill="#FF7A1A" stroke="#141414" stroke-width="4"/>
+            <path d="M40 50 q8 -9 16 0 M250 40 q8 -9 16 0" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+            <polygon points="0,160 90,62 180,160" fill="#14532D" stroke="#141414" stroke-width="4" stroke-linejoin="round"/>
+            <polygon points="130,160 230,52 320,160" fill="#2F9E44" stroke="#141414" stroke-width="4" stroke-linejoin="round"/>
+            <polygon points="208,78 230,52 252,78 240,86 230,76 220,86" fill="#FFF6E5" stroke="#141414" stroke-width="3" stroke-linejoin="round"/>
+            <rect x="0" y="156" width="320" height="64" fill="#7CC7FF" stroke="#141414" stroke-width="4"/>
+            <path d="M30 178 H90 M210 190 H280 M120 204 H180" stroke="#FFF6E5" stroke-width="4" stroke-linecap="round"/>
+            <polygon points="60,156 92,110 124,156" fill="#FFD400" stroke="#141414" stroke-width="4" stroke-linejoin="round"/>
+            <polygon points="84,156 92,132 100,156" fill="#141414"/>
+            <path d="M92 110 V96 H106" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+          <figcaption class="py-3 px-1">
+            <div class="flex items-center justify-between">
+              <span class="font-black text-lg flex items-center gap-2">
+                <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mountain"/></svg>طبیعت‌گردی
+              </span>
+              <span class="font-mono text-xs font-bold opacity-60" dir="ltr">MT. 2,800m</span>
+            </div>
+            <p class="text-xs font-bold opacity-70 mt-1 pb-3">کوه، جنگل و مسیرهای تازه؛ منبع انرژی و الهام.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="card-brutal p-3 pb-0 rotate-2 hover:rotate-0 transition-transform duration-300 relative xl:mt-8" data-reveal style="--d:270ms">
+          <span class="absolute -top-3 left-1/2 -translate-x-1/2 w-24 h-6 bg-accent border-2 border-ink rotate-3" aria-hidden="true"></span>
+          <svg viewBox="0 0 320 220" class="block w-full h-auto border-3 border-ink" role="img" aria-label="تصویرسازی چمدان سفر و هواپیمای کاغذی">
+            <rect width="320" height="220" fill="#7CC7FF"/>
+            <rect x="24" y="30" width="70" height="18" rx="9" fill="#FFF6E5" stroke="#141414" stroke-width="3"/>
+            <rect x="210" y="88" width="60" height="16" rx="8" fill="#FFF6E5" stroke="#141414" stroke-width="3"/>
+            <path d="M20 88 C 90 40, 210 34, 292 66" fill="none" stroke="#141414" stroke-width="3" stroke-dasharray="10 8"/>
+            <polygon points="268,50 306,58 274,72" fill="#FFF6E5" stroke="#141414" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M274 72 L281 60" stroke="#141414" stroke-width="3"/>
+            <rect x="0" y="186" width="320" height="34" fill="#A3E635" stroke="#141414" stroke-width="4"/>
+            <path d="M64 118 c-15 0 -24 10 -24 21 c0 15 24 37 24 37 c0 0 24 -22 24 -37 c0 -11 -9 -21 -24 -21 z" fill="#EF4444" stroke="#141414" stroke-width="4" stroke-linejoin="round"/>
+            <circle cx="64" cy="139" r="8" fill="#FFF6E5" stroke="#141414" stroke-width="3"/>
+            <path d="M156 96 V82 h48 V96" fill="none" stroke="#141414" stroke-width="5"/>
+            <rect x="118" y="96" width="124" height="92" rx="10" fill="#FF7A1A" stroke="#141414" stroke-width="5"/>
+            <rect x="138" y="96" width="13" height="92" fill="#FFD400" stroke="#141414" stroke-width="4"/>
+            <rect x="209" y="96" width="13" height="92" fill="#FFD400" stroke="#141414" stroke-width="4"/>
+            <circle cx="180" cy="132" r="14" fill="#FF5DA2" stroke="#141414" stroke-width="3"/>
+            <rect x="166" y="152" width="28" height="17" fill="#A3E635" stroke="#141414" stroke-width="3" transform="rotate(-8 180 160)"/>
+          </svg>
+          <figcaption class="py-3 px-1">
+            <div class="flex items-center justify-between">
+              <span class="font-black text-lg flex items-center gap-2">
+                <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plane"/></svg>سفر
+              </span>
+              <span class="font-mono text-xs font-bold opacity-60" dir="ltr">ON THE ROAD</span>
+            </div>
+            <p class="text-xs font-bold opacity-70 mt-1 pb-3">شهرها، جاده‌ها و فرهنگ‌های تازه؛ هر سفر یک کلاس درس است.</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- ===== چک‌لیست کوله‌پشتی ===== -->
+      <div class="card-brutal p-5 md:p-6 mt-12" data-reveal>
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h3 class="font-black text-xl flex items-center gap-2">
+            <svg class="ico ico-md" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-backpack"/></svg>
+            چک‌لیست کوله‌پشتی
+          </h3>
+          <button type="button" class="chip-btn !text-xs" @click="resetGear()">
+            <svg class="ico ico-xs" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-rotate"/></svg>
+            از نو
+          </button>
+        </div>
+        <p class="text-xs font-bold opacity-60 mt-1">بر اساس اصول ده‌گانه کوهنوردی + تجربه عکاسی در طبیعت؛ روی هر مورد بزن تا آماده شود.</p>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-2 mt-4">
+          <template x-for="g in gear" :key="g.label">
+            <button type="button"
+                    class="border-2 border-ink px-3 py-2 text-sm font-bold flex items-center gap-2 transition-all text-start"
+                    :class="g.done ? 'bg-accent text-accent-ink shadow-brutal-sm translate-x-[2px] translate-y-[2px]' : 'bg-surface hover:-translate-y-0.5'"
+                    :aria-pressed="g.done ? 'true' : 'false'" @click="g.done=!g.done">
+              <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><use :href="'#'+g.icon"/></svg>
+              <span x-text="g.label"></span>
+              <span class="ms-auto w-4 grid place-items-center">
+                <svg class="ico ico-sm" viewBox="0 0 24 24" x-show="g.done" aria-hidden="true"><use href="#i-check"/></svg>
+              </span>
+            </button>
+          </template>
+        </div>
+
+        <div class="flex items-center gap-4 mt-5">
+          <div class="flex-1 h-4 border-2 border-ink bg-surface overflow-hidden">
+            <div class="h-full bg-success transition-all duration-300" :style="'width:'+(packed/gear.length*100)+'%'"></div>
+          </div>
+          <p class="text-xs font-black whitespace-nowrap" x-text="fa(packed)+' از '+fa(gear.length)+' آماده'"></p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== تماس ===== -->
+  <section id="contact" class="scroll-mt-28">
+    <div class="wrap py-16 md:py-24">
+      <div class="relative bg-accent text-accent-ink border-4 border-ink shadow-brutal-lg p-8 md:p-14 overflow-hidden" data-reveal>
+        <span class="absolute -left-6 -bottom-12 font-mono text-[11rem] leading-none opacity-10 select-none" dir="ltr" aria-hidden="true">@</span>
+        <span class="stamp bg-surface text-ink">
+          <span class="w-2.5 h-2.5 bg-success border-2 border-ink inline-block animate-pulse"></span>
+          آماده همکاری
+        </span>
+        <h2 class="text-4xl md:text-6xl font-black mt-5">بیا حرف بزنیم!</h2>
+        <p class="mt-4 max-w-xl font-bold opacity-90 leading-8">
+          برای همکاری، پیشنهاد یا یک گفت‌وگوی دوستانه، خوشحال می‌شوم از تو بشنوم.
+        </p>
+        <div class="flex flex-wrap gap-4 mt-8 relative">
+          <a href="https://github.com/reza-bayat" target="_blank" rel="noopener noreferrer" class="btn-brutal btn-dark">
+            <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><use href="#i-github"/></svg>
+            گیت‌هاب من
+          </a>
+          <a :href="'mailto:'+email" class="btn-brutal">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg>
+            ارسال ایمیل
+          </a>
+          <button type="button" class="btn-brutal" :class="copied && 'bg-success text-ink-fixed'" @click="copyEmail()">
+            <svg class="ico" viewBox="0 0 24 24" x-show="!copied" aria-hidden="true"><use href="#i-copy"/></svg>
+            <svg class="ico" viewBox="0 0 24 24" x-show="copied" x-cloak aria-hidden="true"><use href="#i-check"/></svg>
+            <span x-text="copied ? 'کپی شد' : 'کپی ایمیل'"></span>
+          </button>
+          <a :href="website" target="_blank" rel="noopener noreferrer" class="btn-brutal">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-globe"/></svg>
+            وب‌سایت من
+            <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+          </a>
+        </div>
+
+        <div class="mt-6 inline-flex flex-wrap items-center gap-2 border-3 border-ink bg-surface text-ink px-4 py-2 shadow-brutal-sm">
+          <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-globe"/></svg>
+          <span class="font-black text-sm">آدرس سایت:</span>
+          <a :href="website" target="_blank" rel="noopener noreferrer"
+             class="font-mono text-sm font-bold underline decoration-2 underline-offset-4"
+             dir="ltr" x-text="website">https://example.com</a>
+        </div>
+
+        <p class="font-mono text-xs font-bold mt-7 opacity-70" dir="ltr">NO FORMS · NO SPAM · JUST LINKS</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="relative z-10 bg-ink-fixed text-cream border-t-4 border-ink">
+  <div class="wrap py-10 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-start">
+    <div class="flex items-center gap-3">
+      <span class="w-10 h-10 grid place-items-center bg-accent text-accent-ink border-3 border-cream font-black text-lg">ر</span>
+      <div>
+        <p class="font-black">رضا بیات</p>
+        <p class="font-mono text-xs opacity-70" dir="ltr">full-stack developer</p>
+      </div>
+    </div>
+    <nav class="flex flex-wrap justify-center gap-5 text-sm font-bold" aria-label="لینک‌های فوتر">
+      <a href="#skills" class="hover:text-accent transition-colors">مهارت‌ها</a>
+      <a href="#projects" class="hover:text-accent transition-colors">پروژه‌ها</a>
+      <a href="#interests" class="hover:text-accent transition-colors">علایق</a>
+      <a href="#contact" class="hover:text-accent transition-colors">تماس</a>
+      <a :href="website" target="_blank" rel="noopener noreferrer" class="hover:text-accent transition-colors inline-flex items-center gap-1">
+        وب‌سایت
+        <svg class="ico ico-xs" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+      </a>
+    </nav>
+    <div class="font-mono text-xs opacity-70 space-y-1">
+      <p dir="ltr">HTML5 + Tailwind CSS + Alpine.js</p>
+      <p>© <span id="year">۱۴۰۵</span> رضا بیات · GitHub Pages</p>
+    </div>
+  </div>
+</footer>
+
+<button type="button" class="icon-btn fixed bottom-5 left-5 z-50 !bg-accent !text-accent-ink"
+        x-show="showTop" x-cloak x-transition.opacity
+        @click="window.scrollTo({top:0,behavior:'smooth'})" aria-label="بازگشت به بالا">
+  <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up"/></svg>
+</button>
+
+<script>
+  const EMAIL   = 'mrrezabayat@gmail.com';
+  const WEBSITE = 'https://example.com';
+
+  const ACCENTS = [
+    { name: 'زرد',    hex: '#FFD400', ink: '#141414' },
+    { name: 'صورتی', hex: '#FF5DA2', ink: '#141414' },
+    { name: 'آبی',   hex: '#2563EB', ink: '#FFFFFF' },
+    { name: 'لایم',  hex: '#A3E635', ink: '#141414' },
+    { name: 'نارنجی',hex: '#FF7A1A', ink: '#141414' }
+  ];
+
+  function lsGet(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }
+  function lsSet(k,v){ try { localStorage.setItem(k,v); } catch(e){} }
+
+  function page(){
+    const savedAccent = parseInt(lsGet('rb-accent') || '0', 10);
+    return {
+      menu:false,
+      ink: lsGet('rb-ink') === '1',
+      accentIdx: (savedAccent >= 0 && savedAccent < ACCENTS.length) ? savedAccent : 0,
+      accents: ACCENTS,
+      email: EMAIL,
+      website: WEBSITE,
+      filter:'all',
+      copied:false, _copyTimer:null,
+      active:'home', progress:0, showTop:false, scrollY:0, _raf:false,
+      reduce: window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+
+      gear:[
+        { icon:'i-droplet',    label:'آب کافی',           done:false },
+        { icon:'i-apple',      label:'خوراکی انرژی‌زا',    done:false },
+        { icon:'i-map',        label:'نقشه آفلاین',       done:false },
+        { icon:'i-flashlight', label:'هدلایت و باتری',    done:false },
+        { icon:'i-cross',      label:'کمک‌های اولیه',     done:false },
+        { icon:'i-shirt',      label:'بارانی و لایه گرم',  done:false },
+        { icon:'i-sun',        label:'ضدآفتاب',           done:false },
+        { icon:'i-glasses',    label:'کلاه و عینک',       done:false },
+        { icon:'i-flame',      label:'فندک و کبریت',      done:false },
+        { icon:'i-knife',      label:'چاقوی چندکاره',     done:false },
+        { icon:'i-battery',    label:'پاوربانک',          done:false },
+        { icon:'i-camera',     label:'دوربین و باتری',    done:false },
+        { icon:'i-footprints', label:'جوراب اضافه',       done:false },
+        { icon:'i-megaphone',  label:'سوت نجات',          done:false },
+        { icon:'i-trash',      label:'کیسه زباله',        done:false },
+        { icon:'i-wallet',     label:'پول نقد و مدارک',   done:false }
+      ],
+
+      get accent(){ return this.accents[this.accentIdx]; },
+      get packed(){ return this.gear.filter(g => g.done).length; },
+      fa(n){ return Number(n).toLocaleString('fa-IR'); },
+
+      init(){
+        this.applyTheme();
+        this.$watch('ink', () => { this.applyTheme(); lsSet('rb-ink', this.ink ? '1' : '0'); });
+        this.$watch('accentIdx', () => { this.applyTheme(); lsSet('rb-accent', String(this.accentIdx)); });
+
+        const els = document.querySelectorAll('[data-reveal]');
+        if (!this.reduce && 'IntersectionObserver' in window) {
+          document.documentElement.classList.add('reveal-ready');
+          const io = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+              if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+            });
+          }, { threshold:.12, rootMargin:'0px 0px -40px 0px' });
+          els.forEach(el => io.observe(el));
+        }
+
+        const y = document.getElementById('year');
+        if (y) y.textContent = new Date().toLocaleDateString('fa-IR', { year:'numeric' });
+        this.onScroll();
+      },
+
+      applyTheme(){
+        const r = document.documentElement;
+        r.dataset.mode = this.ink ? 'ink' : 'paper';
+        r.style.setProperty('--accent', this.accent.hex);
+        r.style.setProperty('--accent-ink', this.accent.ink);
+      },
+      setAccent(i){ this.accentIdx = i; },
+
+      onScroll(){
+        if (this._raf) return;
+        this._raf = true;
+        requestAnimationFrame(() => {
+          this._raf = false;
+          const y = window.scrollY || 0;
+          this.scrollY = y;
+          const h = document.documentElement.scrollHeight - window.innerHeight;
+          this.progress = h > 0 ? Math.min(y / h, 1) : 0;
+          this.showTop = y > 560;
+          let cur = 'home';
+          for (const id of ['home','skills','projects','interests','contact']) {
+            const el = document.getElementById(id);
+            if (el && el.getBoundingClientRect().top <= 140) cur = id;
           }
+          this.active = cur;
+        });
+      },
 
-          const y = document.getElementById('year');
-          if (y) y.textContent = new Date().toLocaleDateString('fa-IR', { year:'numeric' });
-          this.onScroll();
-        },
-
-        applyTheme(){
-          const r = document.documentElement;
-          r.dataset.mode = this.ink ? 'ink' : 'paper';
-          r.style.setProperty('--accent', this.accent.hex);
-          r.style.setProperty('--accent-ink', this.accent.ink);
-        },
-        setAccent(i){ this.accentIdx = i; },
-
-        onScroll(){
-          if (this._raf) return;
-          this._raf = true;
-          requestAnimationFrame(() => {
-            this._raf = false;
-            const y = window.scrollY || 0;
-            this.scrollY = y;
-            const h = document.documentElement.scrollHeight - window.innerHeight;
-            this.progress = h > 0 ? Math.min(y / h, 1) : 0;
-            this.showTop = y > 560;
-            let cur = 'home';
-            for (const id of ['home','skills','projects','interests','contact']) {
-              const el = document.getElementById(id);
-              if (el && el.getBoundingClientRect().top <= 140) cur = id;
-            }
-            this.active = cur;
-          });
-        },
-
-        async copyEmail(){
-          let ok = false;
-          try { await navigator.clipboard.writeText(this.email); ok = true; }
-          catch(e){
-            try {
-              const t = document.createElement('textarea');
-              t.value = this.email; t.style.position = 'fixed'; t.style.opacity = '0';
-              document.body.appendChild(t); t.select();
-              ok = document.execCommand('copy'); t.remove();
-            } catch(_){}
-          }
-          if (ok) {
-            this.copied = true;
-            clearTimeout(this._copyTimer);
-            this._copyTimer = setTimeout(() => this.copied = false, 2200);
-          }
-        },
-        resetGear(){ this.gear.forEach(g => g.done = false); }
-      };
-    }
-  </script>
+      async copyEmail(){
+        let ok = false;
+        try { await navigator.clipboard.writeText(this.email); ok = true; }
+        catch(e){
+          try {
+            const t = document.createElement('textarea');
+            t.value = this.email; t.style.position = 'fixed'; t.style.opacity = '0';
+            document.body.appendChild(t); t.select();
+            ok = document.execCommand('copy'); t.remove();
+          } catch(_){}
+        }
+        if (ok) {
+          this.copied = true;
+          clearTimeout(this._copyTimer);
+          this._copyTimer = setTimeout(() => this.copied = false, 2200);
+        }
+      },
+      resetGear(){ this.gear.forEach(g => g.done = false); }
+    };
+  }
+</script>
 </body>
 </html>
